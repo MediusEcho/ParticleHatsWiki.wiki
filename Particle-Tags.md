@@ -2,4 +2,4 @@ Each item that you display in your menus gui will have several values that you c
 
 **id**                           
 This is the id of the item you wish to display in your menu.
-  You can find the id of an item by enabling the tooltips (F3 + H)
+You can find the id of an item by enabling the tooltips (F3 + H)
