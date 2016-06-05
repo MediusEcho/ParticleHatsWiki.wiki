@@ -12,5 +12,5 @@ This will be the name that appears when a player hovers over the item in the men
 
 **description**
 This will add a description to the item
-`description:
-- '&7Example'`
+
+TODO: Finish this wiki
