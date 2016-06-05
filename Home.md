@@ -1,1 +1,1 @@
-Welcome to the ParticleHatsWiki wiki!
+Welcome to the ParticleHats wiki!
