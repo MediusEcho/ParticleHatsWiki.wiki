@@ -14,11 +14,17 @@ Opens a menu that lists all supported particles for your server version. It will
 ### /h toggle
 Toggles any particles a player has equipped on/off
 ***
+### /h toggle [player]
+@player - The player you want to toggle particles for  
+Toggles any particles the player has equipped on/off  
+***
 ### /h clear
 Removes all particles the player has equipped
 ***
-### /h set [player] particle type location
+### /h set [player] [particle] [type] [location]
 @player - The player you are setting  
 @particle - The name of the particle you wish to set  
 @type - The type of particle you wish to use #Link  
 @location - The location this particle will be displayed relative to the player  
+***
+### /h 
