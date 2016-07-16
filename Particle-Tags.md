@@ -26,9 +26,18 @@ This sets the message a player receives if they don't have permission to equip t
 Adds a description to each particle if the player does not have permission to use it.
 ***
 ### particle [String]
-@String - The name of the particle you want to use.
+@String - The name of the particle you want to use. 
 Sets which particle will be displayed
 ***
 ### [type](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types) [String]
+Sets which type will be displayed
+***
+### location [String]
+@"Head" - Displays particles around the players head.  
+@"Waist" - Displays particles around the players waist.  
+@"Feet" - Displays particles around the players feet.  
+Sets where each particle should be displayed.
+***
+### offset [Double]
 
 TODO: Finish this wiki
