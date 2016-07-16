@@ -21,5 +21,14 @@ You only need to set the last part of the permission here, so if the permission 
 ### no-permission [String]
 @String - A message that will be displayed
 This sets the message a player receives if they don't have permission to equip this hat. If this tag is left blank then the message in "messages.yml" will be used instead.
+***
+### no-permission-lore [List]
+Adds a description to each particle if the player does not have permission to use it.
+***
+### particle [String]
+@String - The name of the particle you want to use.
+Sets which particle will be displayed
+***
+### type [String] 
 
 TODO: Finish this wiki
