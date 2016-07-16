@@ -1,4 +1,4 @@
-### Types are also known as Effects withing the plugin. Some types can be toggled between static and animated.
+### Types are also known as Effects within the plugin. Some types can be toggled between static and animated.
 ***
 ### Halo [Single | Loop]
 @single - This mode will display all the particles at once  
