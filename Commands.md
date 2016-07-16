@@ -1,8 +1,7 @@
 
-***
 ### /h
 Opens the first menu located in menu_index.yml
-
+***
 ### /h help
 Opens the help menu where you can view each command
 
