@@ -1,4 +1,6 @@
 ### Types are also known as Effects within the plugin. Some types can be toggled between static and animated.
+
+If you are changing the type through the menu editor, you can easily switch modes. If you decide to edit a menu through its .yml file then you will need to add "animated: true|false" to a particle if you want it to loop
 ***
 ### Halo [Single | Loop]
 @single - This mode will display all the particles at once  
