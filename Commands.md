@@ -17,7 +17,7 @@ Toggles any particles a player has equipped on/off
 ### /h clear
 Removes all particles the player has equipped
 ***
-### /h set <player> <particle> <type> <location>
+### /h set [player] particle type location
 @player - The player you are setting  
 @particle - The name of the particle you wish to set  
 @type - The type of particle you wish to use #Link  
