@@ -8,6 +8,7 @@ This type displays a ring of particles around the player. Changing the location 
 ***
 ### Trail
 This type displays random particles in a close group. Changing the location will affect where this type is displayed.
+![Trail](http://i.imgur.com/LPcKJL3.png)
 ***
 ### Cape
 This type will display a cape on the players back, and will rotate as the player rotates.
