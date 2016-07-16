@@ -57,7 +57,7 @@ Sets the color of this particle. Only certain particles will allow custom colors
 ### price [Integer]
 Sets how much this particle will cost. Only works if Vault or Experience are enabled in the config.
 ***
-### action [String]
+### [action](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions) [String]
 @String - The action this particle will execute
 Sets what kind of action this particle will execute.
 ***
@@ -71,6 +71,9 @@ Sets the block-data that will be displayed. Only support a few particles. Each p
 ### animated [Boolean]
 Sets whether or not this particles type is animated.
 ***
+### command [String]
+@String - The command the player will execute
+Sets which command you want the player to execute.
 ### node
 Nodes are secondary particles that can be set the same way as above. Each node can also contain a node. So there is an endless amount of particles that can be configured. Each node takes the same tags stated above.
 
