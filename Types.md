@@ -21,4 +21,23 @@ This type will display wings on the players back, and will rotate as the player 
 @loop - This mode will slowly loop through all the particles animating the type
 This type displays 3 rows of particles that arch over the players head. This type will also rotate with the player.
 ***
-### Atom
+### Atom [Single | Loop]
+@single - This mode will display all the particles at once  
+@loop - This mode will slowly loop through all the particles animating the type
+This type displays 3 rings around the player in an Atom shape.
+***
+### Sphere [Single | Loop]
+@single - This mode will display all the particles at once  
+@loop - This mode will slowly loop through all the particles animating the type
+This type displays a complete sphere around the player.
+***
+### Crystal
+This type will display a crystal above the players head. It will also follow any head movements to always remain above the player.
+***
+### Helix [Single | Loop]
+@single - This mode will display all the particles at once  
+@loop - This mode will slowly loop through all the particles animating the type
+This type will display 3 lines that vertically wrap around the player.
+***
+### Fixed Halo
+This type will display a Halo that always remains above the players head.
