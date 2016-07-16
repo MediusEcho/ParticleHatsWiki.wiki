@@ -12,9 +12,11 @@ This type displays random particles in a close group. Changing the location will
 ***
 ### Cape
 This type will display a cape on the players back, and will rotate as the player rotates.
+![Cape](http://i.imgur.com/FFFBkjQ.png)
 ***
 ### Wings
 This type will display wings on the players back, and will rotate as the player rotates.
+![Wings](http://i.imgur.com/kpY3id3.png)
 ***
 ### Vortex [Single | Loop]
 @single - This mode will display all the particles at once  
