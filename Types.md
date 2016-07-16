@@ -51,6 +51,6 @@ This type will display a crystal above the players head. It will also follow any
 This type will display 3 lines that vertically wrap around the player.
 ![Helix](http://i.imgur.com/BCNIXtN.png)
 ***
-### Fixed Halo
+### Fixed Halo (Fixed_Halo)
 This type will display a Halo that always remains above the players head.
 ![Fixed Halo](http://i.imgur.com/LhwFJuh.png)
