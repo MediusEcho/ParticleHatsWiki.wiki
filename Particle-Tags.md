@@ -39,5 +39,39 @@ Sets which type will be displayed
 Sets where each particle should be displayed.
 ***
 ### offset [Double]
+@Double - Change how high or low particles are displayed relative to their location.
+Allows for finer control of where particles are displayed.
+***
+### speed [Integer]
+Sets how fast particles move. Some particles will display random colors with a speed of 1.
+***
+### Count [Integer]
+Sets how many particles are displayed each tick for this particle
+***
+### Color [r, g, b]
+@r - The red color value  
+@g - The green color value  
+@b - The blue color value  
+Sets the color of this particle. Only certain particles will allow custom colors. Each particle that supports color will say so in /h list.
+***
+### price [Integer]
+Sets how much this particle will cost. Only works if Vault or Experience are enabled in the config.
+***
+### action [String]
+@String - The action this particle will execute
+Sets what kind of action this particle will execute.
+***
+### mode [String]
+Sets when this particle should be displayed.
+***
+### block-data [String, Integer]
+@String - The name of the material
+@Integer - The damage-value of the material
+Sets the block-data that will be displayed. Only support a few particles. Each particle that supports block-data will say so in /h list.
+### animated [Boolean]
+Sets whether or not this particles type is animated.
+***
+### node
+Nodes are secondary particles that can be set the same way as above. Each node can also contain a node. So there is an endless amount of particles that can be configured. Each node takes the same tags stated above.
 
 TODO: Finish this wiki
