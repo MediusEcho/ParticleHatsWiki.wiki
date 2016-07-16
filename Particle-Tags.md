@@ -29,6 +29,6 @@ Adds a description to each particle if the player does not have permission to us
 @String - The name of the particle you want to use.
 Sets which particle will be displayed
 ***
-### type [String] [Found Here](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types)
+### [type](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types) [String]
 
 TODO: Finish this wiki
