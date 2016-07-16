@@ -1,3 +1,5 @@
+## There are currently 11 Types to use in this plugin
+***
 ### Halo [Single | Loop]
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type  
