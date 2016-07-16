@@ -1,1 +1,1 @@
-Welcome to the ParticleHats wiki!
+![ParticleHats Banner](http://i.imgur.com/4kxcOsc.png?1)
