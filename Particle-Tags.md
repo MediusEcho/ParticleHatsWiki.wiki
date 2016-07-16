@@ -61,7 +61,7 @@ Sets how much this particle will cost. Only works if Vault or Experience are ena
 @String - The action this particle will execute
 Sets what kind of action this particle will execute.
 ***
-### mode [String]
+### [mode](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes) [String]
 Sets when this particle should be displayed.
 ***
 ### block-data [String, Integer]
