@@ -1,4 +1,4 @@
-## There are currently 11 Types to use in this plugin
+### Types are also known as Effects withing the plugin. Some types can be toggled between static and animated.
 ***
 ### Halo [Single | Loop]
 @single - This mode will display all the particles at once  
