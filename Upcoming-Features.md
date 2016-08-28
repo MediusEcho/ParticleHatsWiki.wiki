@@ -18,3 +18,8 @@ Next Version: 3.1.0
   - /h set <player> <particle> <type> <location> <speed> <animated>
   - /h set <player> <particle> <type> <location> <speed> <animated> <frequency>
 ```
+
+#Features
+```
+- Added ability to change a types update frequency, allowing animations to be displayed faster or slower. Animations are currently locked at every 2 ticks.
+```
