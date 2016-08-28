@@ -25,4 +25,28 @@ Allow players to open the supported particles list
   
 - particlehats.command.reload (/h reload)
 Allow players to reload the plugin
+  
+- particlehats.command.toggle (/h toggle)
+Allow players to toggle their particles on/off
+  
+- particlehats.command.clear (/h clear)
+Allow players to remove any active particles they have equipped
+  
+- particlehats.command.create_menu (/h create <name>)
+Allow players to create new menus
+  
+- particlehats.command.edit (/h edit <name>)
+Allow players to edit any menu they wish
+  
+- particlehats.command.edit.<name> (/h edit <name>)
+Allow players to only edit a specific menu
+  
+- particlehats.command.set (/h set <player> <particle> <type> <location>)
+Allow players to equip other players through this command
+  
+- particlehats.command.open (/h open <name>)
+Allow players to open specific menus instead of going through /h
+  
+- particlehats.command.open_other (/h open <player> <name>)
+Allow players to open menus for other players
 ```
