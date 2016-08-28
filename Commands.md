@@ -15,38 +15,52 @@ Opens a menu that lists all supported particles for your server version. It will
 Toggles any particles a player has equipped on/off
 ***
 ### /h toggle [player]
+```
 @player - The player you want to toggle particles for  
+```
 Toggles any particles the player has equipped on/off  
 ***
 ### /h clear
 Removes all particles the player has equipped
 ***
 ### /h clear [player]
-@player - The player you want to clear particles for  
+```
+@player - The player you want to clear particles for 
+``` 
 Removes all particles the player has equipped
 ***
 ### /h set [player] [particle] [type] [location]
+```
 @player - The player you are setting  
 @particle - The name of the particle you wish to set  
 @type - The type of particle you wish to use #Link  
-@location - The location this particle will be displayed relative to the player  
+@location - The location this particle will be displayed relative to the player 
+``` 
 Creates a new particle with the 3 properties above and assigns it to the player.
 ***
 ### /h create [menu name]
+```
 @menu name - The name of the new menu you are creating  
+```
 Creates a new menu and opens it in the menu editor.
 ***
 ### /h edit [menu name]
+```
 @menu name - The name of the menu you wish to start editing
+```
 Opens the menu editor for the menu you choose
 ***
 ### /h open [menu name] or [page number]
+```
 @menu name - The name of the menu you wish to open
 @page number - The page this menu is on
+```
 Opens the menu at the given position
 ***
 ### /h open [player] [menu name] or [page number]
+```
 @player - The player that will open the menu
 @menu name - The name of the menu you wish to open
 @page number - The page this menu is on
+```
 Opens the menu at the given position for the player
