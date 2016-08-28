@@ -9,7 +9,7 @@ defaults:
   # - particles.yml
   generate_config_files: true
   #
-  # Choose which world particles are allowed in
+  # Choose which world particles are disabled in
   disabled_worlds: []
   #
   # Will only display particles if the player has permission for that world
