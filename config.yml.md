@@ -2,7 +2,6 @@ Here is a full copy of the config.yml if you are missing anything
 
 ***
 ```
-# Permissions:
 defaults:
   #
   # Generate the default config files
