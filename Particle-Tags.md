@@ -65,14 +65,14 @@ Sets what kind of action this particle will execute.
 Sets when this particle should be displayed.
 ***
 ### block-data [String, Integer]
-@String - The name of the material
+@String - The name of the material  
 @Integer - The damage-value of the material
 Sets the block-data that will be displayed. Only support a few particles. Each particle that supports block-data will say so in /h list.
 ### animated [Boolean]
 Sets whether or not this particles type is animated.
 ***
 ### command [String]
-@String - The command the player will execute
+@String - The command the player will execute  
 Sets which command you want the player to execute.
 ### node
 Nodes are secondary particles that can be set the same way as above. Each node can also contain a node. So there is an endless amount of particles that can be configured. Each node takes the same tags stated above.
