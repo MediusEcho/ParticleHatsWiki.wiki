@@ -1,7 +1,7 @@
 Each permission this plugin uses:
 
 ***
-Particles:  
+##Particles:  
 ```
 particlehats.particle.all
 ```
