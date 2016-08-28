@@ -23,3 +23,11 @@ Next Version: 3.1.0
 ```
 - Added ability to change a types update frequency, allowing animations to be displayed faster or slower. Animations are currently locked at every 2 ticks.
 ```
+***
+#Work in Progress
+These features are being worked on, but may not appear in the next update
+```
+- mysql support
+- particle color selection in menu editor
+- string input for various editor features (menu renaming, item description, etc)
+```
