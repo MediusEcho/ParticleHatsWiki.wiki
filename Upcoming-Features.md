@@ -24,6 +24,7 @@ Next Version: 3.1.0
 ##Work in Progress
 These features are being worked on, but may not appear in the next update
 ```
+- automatic config file updating
 - mysql support
 - particle color selection in menu editor
 - string input for various editor features (menu renaming, item description, etc)
