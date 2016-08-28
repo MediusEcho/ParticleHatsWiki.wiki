@@ -49,4 +49,7 @@ Allow players to open specific menus instead of going through /h
   
 - particlehats.command.open_other (/h open <player> <name>)
 Allow players to open menus for other players
+  
+- particlehats.command.all
+Allow players to use any command
 ```
