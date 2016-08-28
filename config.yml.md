@@ -3,27 +3,6 @@ Here is a full copy of the config.yml if you are missing anything
 ***
 ```
 # Permissions:
-# - particlehats.command.all: Grants access to all commands
-#
-#   Particles:
-#   - particlehats.particle.all: Grants access to all particles
-#   - particlehats.particle.<custom>
-#     Each particle can have its own permission set.
-#
-#   Command permissions:
-#   - /h create : particlehats.command.create_menu
-#   - /h edit : particlehats.command.edit (to edit every menu) & particlehats.command.edit.<menu name> (for specific menus)
-#   - /h reload : particlehats.command.reload
-#   - /h toggle <player> : particlehats.command.toggle_other
-#   - /h set <player> : particlehats.command.set
-#   - /h list : particlehats.command.list
-#   - /h clear <player> : particlehats.command.clear_other
-#   - /h : particlehats.command.h
-#   - /h help : particlehats.command.help
-#   - /h open <menu name | page number> : particlehats.command.open (for every menu) & particlehats.command.open.<menu name> (for specific menus)
-#   - /h open <player> <menu name | page number> : particlehats.command.open_other
-#   - /h set <player> : particlehats.command.set
-#
 defaults:
   #
   # Generate the default config files
