@@ -5,8 +5,10 @@ If you are changing the type through the menu editor, you can easily switch mode
 If you are editing a particles type through the config file then make sure to include 'animated: <true|false>' to choose between loop and single mode. This value will automatically get added if you edit the particle through the in-game editor.
 ***
 ### Halo [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type  
+```
 This type displays a ring of particles around the player. Changing the location will affect where this type is displayed.
 ![Halo](http://i.imgur.com/oZEGqur.png)
 ***
