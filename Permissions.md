@@ -14,5 +14,15 @@ This will allow you to create groups of particles that only certain players can 
 ***  
 ##Commands:
 ```
-- particlehats.command.h (/h)
+- particlehats.command.h (/h)  
+Allow players to open the particle menu
+  
+- particlehats.command.help (/h help)
+Allow players to open the help menu
+  
+- particlehats.command.list (/h list)
+Allow players to open the supported particles list
+  
+- particlehats.command.reload (/h reload)
+Allow players to reload the plugin
 ```
