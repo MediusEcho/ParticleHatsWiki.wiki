@@ -18,7 +18,7 @@ Opens the next page in the menu. Follows the order set in "menu_index.yml".
 ***
 ### Previous Page (Prev_Page)
 ```
-actions: prev_page
+action: prev_page
 ```
 Opens the previous page in the menu. Follows the order set in "menu_index.yml".
 ***
