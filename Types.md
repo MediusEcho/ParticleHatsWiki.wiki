@@ -25,25 +25,33 @@ This type will display wings on the players back, and will rotate as the player 
 ![Wings](http://i.imgur.com/kpY3id3.png)
 ***
 ### Vortex [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type
+```
 ![Vortex](http://i.imgur.com/PzPJAUN.png)
 ***
 ### Arch [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type
+```
 This type displays 3 rows of particles that arch over the players head. This type will also rotate with the player.
 ![Arch](http://i.imgur.com/TLD78su.png)
 ***
 ### Atom [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type
+```
 This type displays 3 rings around the player in an Atom shape.
 ![Atom](http://i.imgur.com/Ve5BULb.png)
 ***
 ### Sphere [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type
+```
 This type displays a complete sphere around the player.
 ![Sphere](http://i.imgur.com/8eb6mKt.png)
 ***
@@ -52,8 +60,10 @@ This type will display a crystal above the players head. It will also follow any
 ![Crystal](http://i.imgur.com/Y7ue1iV.png)
 ***
 ### Helix [Single | Loop]
+```
 @single - This mode will display all the particles at once  
 @loop - This mode will slowly loop through all the particles animating the type
+```
 This type will display 3 lines that vertically wrap around the player.
 ![Helix](http://i.imgur.com/BCNIXtN.png)
 ***
