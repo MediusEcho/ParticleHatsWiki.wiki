@@ -76,5 +76,3 @@ Sets whether or not this particles type is animated.
 Sets which command you want the player to execute.
 ### node
 Nodes are secondary particles that can be set the same way as above. Each node can also contain a node. So there is an endless amount of particles that can be configured. Each node takes the same tags stated above.
-
-TODO: Finish this wiki
