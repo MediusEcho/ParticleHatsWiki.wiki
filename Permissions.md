@@ -53,3 +53,10 @@ Allow players to open menus for other players
 - particlehats.command.all
 Allow players to use any command
 ```
+***
+##Worlds
+```
+- particlehats.world.<world name>
+Allow particles to be displayed in this world
+* Only works if you have "check_world_permission" set to true in config.yml
+```
