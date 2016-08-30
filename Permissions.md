@@ -54,7 +54,7 @@ Allow players to open menus for other players
 Allow players to use any command
 ```
 ***
-##Worlds
+##Worlds:
 ```
 - particlehats.world.<world name>
 Allow particles to be displayed in this world
