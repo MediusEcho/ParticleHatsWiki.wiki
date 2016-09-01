@@ -20,6 +20,11 @@ Next Version: 3.1.0
 - Ability to change a particles update frequency separate from the default value in config.yml
   - This will allow players to have particles that animate faster/slower than others.
 ```
+
+##Additions
+```
+- Added Inverse_Vortex effect, same as vortex.
+```
 ***
 ##Work in Progress
 These features are being worked on, but may not appear in the next update
