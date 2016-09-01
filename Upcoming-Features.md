@@ -23,7 +23,7 @@ Next Version: 3.1.0
 
 ##Additions
 ```
-- Added Inverse_Vortex effect, same as vortex.
+- Added Inverse_Vortex effect. An inverted version of vortex.
 ```
 ***
 ##Work in Progress
