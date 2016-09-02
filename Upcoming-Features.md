@@ -19,6 +19,7 @@ Next Version: 3.1.0
   - /h set <player> <particle> <type> <location> <speed> <animated> <frequency>
 - Ability to change a particles update frequency separate from the default value in config.yml
   - This will allow players to have particles that animate faster/slower than others.
+- Particle selection menu in menu editor will now tell you if a particle supports color/block-data
 ```
 
 ##Additions
