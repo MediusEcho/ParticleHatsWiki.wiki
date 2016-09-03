@@ -26,12 +26,12 @@ Next Version: 3.1.0
 ```
 - Added Inverse_Vortex effect. An inverted version of vortex.
 - Added color selection menu for particles that support it.
+- config.yml & messages.yml will now auto-update when new values are added.
 ```
 ***
 ##Work in Progress
 These features are being worked on, but may not appear in the next update
 ```
-- automatic config file updating
 - mysql support
 - string input for various editor features (menu renaming, item description, etc)
 ```
