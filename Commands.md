@@ -29,12 +29,15 @@ Removes all particles the player has equipped
 ``` 
 Removes all particles the player has equipped
 ***
-### /h set [player] [particle] [type] [location]
+### /h set [player] [particle] [type] [location] [speed] [animated] [frequency]
 ```
 @player - The player you are setting  
 @particle - The name of the particle you wish to set  
 @type - The type of particle you wish to use #Link  
 @location - The location this particle will be displayed relative to the player 
+@speed - Sets the speed of this particle. Some particles will have random colors with a speed of 1
+@animated - Some types will have animations that you can enable usage is (true | false)
+@frequency - Set how often this particle is displayed. Default value can be set in config.yml
 ``` 
 Creates a new particle with the 3 properties above and assigns it to the player.
 ***
