@@ -40,6 +40,7 @@ Removes all particles the player has equipped
 @frequency - Set how often this particle is displayed. Default value can be set in config.yml
 ``` 
 Creates a new particle with the 3 properties above and assigns it to the player.
+* speed, animated, & frequency are optional arguments. The command will work as intended if you don't include them. If you choose to include those arguments, they need to be added as seen above
 ***
 ### /h create [menu name]
 ```
