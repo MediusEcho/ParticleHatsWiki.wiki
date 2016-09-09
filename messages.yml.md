@@ -2,6 +2,8 @@ Here is a full copy of messages.yml if you are missing anything
 
 ***
 ```
+# Current messages.yml version
+config-version: 1.0
 messages:
   #
   #
