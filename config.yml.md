@@ -2,6 +2,8 @@ Here is a full copy of the config.yml if you are missing anything
 
 ***
 ```
+# Current config.yml version.
+config-version: 1.0
 defaults:
   #
   # Generate the default config files
