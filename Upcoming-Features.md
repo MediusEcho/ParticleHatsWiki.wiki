@@ -10,6 +10,7 @@ Next Version: TBA
 ##Work in Progress
 These features are being worked on, but may not appear in the next update
 ```
-- mysql support
+- MySQL support
 - string input for various editor features (menu renaming, item description, etc)
+- Demo's for particles, allow players to try a particle before they purchase one (if purchasing is enabled)
 ```
