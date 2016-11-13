@@ -5,6 +5,11 @@ This page will be reserved for upcoming changes and features.
 Current Version: 3.1.0
 Next Version: TBA
 ```
+***
+
+####Implemented:
+- Support for renaming menu names through the menu editor.
+  
 
 ***
 ##Work in Progress
