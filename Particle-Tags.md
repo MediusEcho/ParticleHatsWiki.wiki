@@ -55,7 +55,6 @@ Sets how many particles are displayed each tick for this particle
 Sets the color of this particle. Only certain particles will allow custom colors. Each particle that supports color will say so in /h list.
 
 ```
-example:
 color:
   r: 255
   g: 255
@@ -76,6 +75,11 @@ Sets when this particle should be displayed.
 @String - The name of the material  
 @Integer - The damage-value of the material
 Sets the block-data that will be displayed. Only support a few particles. Each particle that supports block-data will say so in /h list.
+```
+block-data
+  id: STONE (the id, or name, of the item you want to use)
+  damage-value: 0
+```
 ### animated [Boolean]
 Sets whether or not this particles type is animated.
 ***
