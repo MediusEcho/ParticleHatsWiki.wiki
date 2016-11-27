@@ -53,6 +53,14 @@ Sets how many particles are displayed each tick for this particle
 @g - The green color value  
 @b - The blue color value  
 Sets the color of this particle. Only certain particles will allow custom colors. Each particle that supports color will say so in /h list.
+
+```
+example:
+color:
+  r: 255
+  g: 255
+  b: 255
+```
 ***
 ### price [Integer]
 Sets how much this particle will cost. Only works if Vault or Experience are enabled in the config.
