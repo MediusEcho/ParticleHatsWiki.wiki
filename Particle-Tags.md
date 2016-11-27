@@ -37,7 +37,7 @@ permission: 'vip'
 ```
 ***
 ### no-permission [String]
-@String - A message that will be displayed
+@String - A message that will be displayed  
 This sets the message a player receives if they don't have permission to equip this hat. If this tag is left blank then the message in "messages.yml" will be used instead.
 ```
 no-permission: '&4This particle is reserved for vip'
