@@ -23,4 +23,4 @@ This particle will be displayed while the player is afk.
 mode: when_peaceful
 ```
 This particle will continue to display until the player engages in pvp.
-This mode has several flags that can be toggles in the config.
+This mode has several flags that can be toggled in the config.
