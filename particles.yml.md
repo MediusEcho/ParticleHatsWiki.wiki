@@ -1,3 +1,4 @@
+```
 settings:
   title: '&8Pick a particle, any particle'
   size: 6
@@ -502,3 +503,4 @@ items:
     count: 1
     offset: 0.0
     animated: false
+```
