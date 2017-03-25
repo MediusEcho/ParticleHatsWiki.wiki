@@ -1,3 +1,4 @@
+Default menu
 ```
 settings:
   title: '&8Pick a particle, any particle'
