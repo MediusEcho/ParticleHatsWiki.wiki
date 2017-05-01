@@ -86,4 +86,10 @@ defaults:
     #
     # Check for combat with friendly npc's
     check_npc: false
+  # Opens the default_menu when a player uses the specific item in their hand
+  open_menu_with_item:
+    enabled: false
+    default_menu: particles.yml
+    id: NETHER_STAR
+    damage-value: 0
 ```
