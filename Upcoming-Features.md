@@ -2,17 +2,16 @@ This page will be reserved for upcoming changes and features.
 
 ***
 ```
-Current Version: 3.2.0
+Current Version: 3.3.0
 Next Version: TBA
 ```
 ***
 
-####Implemented:
-- Support for renaming menu names through the menu editor.
+#### Implemented:
   
 
 ***
-##Work in Progress
+## Work in Progress
 These features are being worked on, but may not appear in the next update
 ```
 - MySQL support
