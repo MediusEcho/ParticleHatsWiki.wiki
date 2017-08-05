@@ -4,6 +4,7 @@
 > * [Reload Command](#reload)
 > * [List Command](#supported-particles)
 > * [Toggle Command](#toggle-particles)
+> * [Clear Command](#clear-command)
 
 ## Main Command
 > `/h`  
@@ -39,24 +40,24 @@
 
 ## Toggle Particles Extended
 > `/h toggle [player]`  
-> permission: particlehats.command.toggle_other
+> permission: `particlehats.command.toggle_other`
 >
 > Toggle the target players equipped particles on / off
 
-### /h toggle [player]
-```
-@player - The player you want to toggle particles for  
-```
-Toggles any particles the player has equipped on/off  
-***
-### /h clear
-Removes all particles the player has equipped
-***
-### /h clear [player]
-```
-@player - The player you want to clear particles for 
-``` 
-Removes all particles the player has equipped
+## Clear Command
+> `/h clear`  
+> permission: `particlehats.command.clear`
+>
+> Disables all active particles the player has equipped (Similar to /h toggle, but you can't toggle them back on)
+
+## Clear Command Extended
+> `/h toggle [player]`
+> permission: `particlehats.command.clear_other`
+>
+> Disables all active particles for the target player
+
+
+
 ***
 ### /h set [player] [particle] [type] [location] [speed] [animated] [frequency]
 ```
