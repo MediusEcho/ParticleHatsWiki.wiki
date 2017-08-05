@@ -9,7 +9,7 @@ Each item that you display in your menus gui will have several values that you c
 > * [Permission Denied](#permission-denied)
 > * [Permission Description](#permission-denied-description)
 > * [Types](#particle-types)
-> * [Locations](#particle-locations)
+> * [Locations](#particle-location)
 > * [Offset](#particle-offset)
 > * [Speed](#particle-speed)
 > * [Count](#particle-count)
