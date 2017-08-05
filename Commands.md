@@ -1,15 +1,19 @@
 ## Content
 > * [Base Command](#main-command)
+> * [Help](#help)
 
 ## Main Command
-> `/h`
+> `/h`  
+> permission: `particlehats.command.h`
+>
+> Opens the first menu assigned in `menu_index.yml`
 
-### /h
-Opens the first menu located in menu_index.yml
-***
-### /h help
-Opens the help menu where you can view each command
-***
+## Help
+> `/h help`  
+> permission: `particlehats.command.help`
+>
+> Shows all available commands in-game
+
 ### /h reload
 Reloads all configuration files this plugin uses
 ***
