@@ -87,9 +87,11 @@
 ## Edit Menu
 > `/h edit [menu name]`  
 > permission: `particlehats.command.edit`: Gives the player permission to edit every menu  
-> permission: `particlehats.command.edit.[menu name]`: Gives the player permission to only edit this menu
+> permission: `particlehats.command.edit.[*menu name]`: Gives the player permission to only edit this menu
 >
 > Opens the menu editor for this menu
+>
+> \* When giving players the permission to edit specific menus make sure to include .yml in your permission. Example: `particlehats.command.edit.vip.yml
 
 ###### [Content ▲](#content)
 ### /h open [menu name] or [page number]
