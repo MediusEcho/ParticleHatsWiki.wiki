@@ -18,7 +18,7 @@
 >
 > Every particle has a `permission` tag assigned to them, if you do not specify this property it will default to `all`
 >
-> If you are having issues with permissions make sure `defaults.flags.permission` is set to `true`
+> If you are having issues with permissions make sure `defaults.flags.permission` is set to `true` in [config.yml](config.yml)
 
 ## World Permission
 > `particlehats.world.[world name]`  
