@@ -1,18 +1,16 @@
 Each permission this plugin uses:
 
-***
-##Particles:  
-```
-- particlehats.particle.all
-Grants permission to use all particles  
-  
-- particlehats.particle.<custom>  
-When you create a new particle for your menu, you can set a custom permission  
-that will only apply to that particle.  
-This will allow you to create groups of particles that only certain players can use.
-```
+## Every Particle
+> `particlehats.particle.all`
+> Gives the player permission for every particle / hat you create
+
+## Specific Particles
+> `particlehats.particle.[name]`
+> You have the option to give particles a unique permission when creating them. You can use this to give players
+> permission for a specific particle.
+
 ***  
-##Commands:
+## Commands:
 ```
 - particlehats.command.h (/h)  
 Allow players to open the particle menu
