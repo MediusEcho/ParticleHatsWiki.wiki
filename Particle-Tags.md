@@ -41,22 +41,13 @@ Each item that you display in your menus gui will have several values that you c
 > Sends this message to the player equipping the particle if they don't have permission.  
 > Defaults to the message in `messages.yml` if left blank.
 
-### no-permission-lore [List]
-Adds a description to each particle if the player does not have permission to use it.
-```
-no-permission-lore:
-- 'Here is a big block of'
-- 'text explaining why you'
-- 'cannot use this particle'
-```
-***
-### particle [String]
-@String - The name of the particle you want to use. 
-Sets which particle will be displayed
-```
-particle: reddust
-```
-***
+## Permission Denied Description
+> ```
+> no-permission-lore:  
+> - "&cThis particle is for vip only"
+> ```
+> Adds a description to the end of the existing description if this player does not have permission for this particle.
+
 ### [type](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types) [String]
 Sets which type will be displayed
 ```
