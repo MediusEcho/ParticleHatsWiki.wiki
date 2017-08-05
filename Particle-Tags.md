@@ -17,7 +17,7 @@ Each item that you display in your menus gui will have several values that you c
 > Set which [particle](Particles) you would like to display.
 
 ## Display Name
-> `name: "&6Super Awesome Redstone Particle"
+> `name: "&6Super Awesome Redstone Particle"`
 >
 > Sets the name of the item players will see when they hover over the item.
 
@@ -26,7 +26,7 @@ Each item that you display in your menus gui will have several values that you c
 > description:  
 > - "&7Text here"  
 > - "&7Even more text here"
->
+> ```
 > Gives this particle a description that will display under their display name
 
 ### permission [String]
