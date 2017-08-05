@@ -17,6 +17,8 @@ Each permission this plugin uses:
 >     particle: reddust
 >     permission: vip
 > ```
+>
+> Every particle has a `permission` tag assigned to them, if you do not specify this property it will default to `all`
 
 ***  
 ## Commands:
