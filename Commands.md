@@ -91,16 +91,19 @@
 >
 > Opens the menu editor for this menu
 >
-> \* When giving players the permission to edit specific menus make sure to include .yml in your permission. Example: `particlehats.command.edit.vip.yml
+> \* When giving players the permission to edit specific menus make sure to include .yml in your permission. Example: `particlehats.command.edit.vip.yml`
 
 ###### [Content ▲](#content)
-### /h open [menu name] or [page number]
-```
-@menu name - The name of the menu you wish to open
-@page number - The page this menu is on
-```
-Opens the menu at the given position
-***
+
+## Open Menu
+> `/h open [menu name]` or `[page number]`  
+> permission: `particlehats.command.open`: Gives the player permission to open every menu  
+> permission: `particlehats.command.open.[*menu name]`: Gives the player permission to only open this menu
+>
+> Opens this menu normally (Similar to `/h`)
+>
+> \* When giving players the permission to open specific menus make sure to include .yml in your permission. Example: `particlehats.command.open.vip.yml`
+
 ### /h open [player] [menu name] or [page number]
 ```
 @player - The player that will open the menu
