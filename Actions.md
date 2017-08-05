@@ -45,7 +45,7 @@ Used when the player tries to equip a particle they have not yet purchased, a se
 > Clears all active particles from the player.
 ***
 ## Execute a command
-> `action: command`
+> action: `command`  
 > command: `h help` (example)
 >
 > Makes the player execute your custom command
