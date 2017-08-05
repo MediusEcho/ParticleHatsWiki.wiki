@@ -1,11 +1,11 @@
 Each permission this plugin uses:
 
 ## Every Particle
-> `particlehats.particle.all`
+> `particlehats.particle.all`  
 > Gives the player permission for every particle / hat you create
 
 ## Specific Particles
-> `particlehats.particle.[name]`
+> `particlehats.particle.[name]`  
 > You have the option to give particles a unique permission when creating them. You can use this to give players
 > permission for a specific particle.
 
