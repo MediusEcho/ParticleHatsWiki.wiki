@@ -1,34 +1,34 @@
 Each item that you display in your menus gui will have several values that you can change to your liking
 
-### id [String]
-@String - The name of the Material
-This is the id of the item you wish to display in your menu.
-You can find the id of an item by enabling the tooltips (F3 + H)
-```
-id: REDSTONE_BLOCK
-```
-***
-### damage-value [Integer]
-Some items will have a difference appearance when damaged (ie: dyes, wool, clay)
-```
-damage-value: 0
-```
-***
-### name [String]
-This will be the name that appears when a player hovers over the item in the menu.
-```
-name: '&6This particle is awesome'
-```
-***
-### description [List]
-This will add a description to the particle.
-```
-description:
-- 'Some text here'
-- 'Some more text here'
-- 'Even more text here'
-```
-***
+## Particle ID
+> `id: REDSTONE`
+>
+> Set which item will be displayed in your menu.  
+> Defaults to `STONE` is left blank
+
+## Damage Value
+> `damage-value: 0`
+>
+> Some items like wool have different colors for their damage-values. Changing this will change your items appearance
+
+## Particles
+> `particle: reddust`
+>
+> Set which [particle](Particles) you would like to display.
+
+## Display Name
+> `name: "&6Super Awesome Redstone Particle"
+>
+> Sets the name of the item players will see when they hover over the item.
+
+## Particle Description
+> ```
+> description:  
+> - "&7Text here"  
+> - "&7Even more text here"
+>
+> Gives this particle a description that will display under their display name
+
 ### permission [String]
 Particles will have a permission of "particlehats.particle.all" by default. This tag will override that permission.
 You only need to set the last part of the permission here, so if the permission was "particlehats.particle.vip" then you would only need to set the permission as "vip".
