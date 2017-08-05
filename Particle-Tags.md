@@ -32,23 +32,15 @@ Each item that you display in your menus gui will have several values that you c
 ## Permission
 > `permission: vip`
 >
-> Give this particle a specific permission. Defaults to `all` is nothing is set
+> Give this particle a specific permission. Defaults to `all` is nothing is set  
 > [more info](Permissions#specific-particles)
 
-### permission [String]
-Particles will have a permission of "particlehats.particle.all" by default. This tag will override that permission.
-You only need to set the last part of the permission here, so if the permission was "particlehats.particle.vip" then you would only need to set the permission as "vip".
-```
-permission: 'vip'
-```
-***
-### no-permission [String]
-@String - A message that will be displayed  
-This sets the message a player receives if they don't have permission to equip this hat. If this tag is left blank then the message in "messages.yml" will be used instead.
-```
-no-permission: '&4This particle is reserved for vip'
-```
-***
+## Permission Denied
+> `no-permission: "&cYou don't have permission to use this particle"`
+>
+> Sends this message to the player equipping the particle if they don't have permission.  
+> Defaults to the message in `messages.yml` if left blank.
+
 ### no-permission-lore [List]
 Adds a description to each particle if the player does not have permission to use it.
 ```
