@@ -51,12 +51,23 @@
 > Disables all active particles the player has equipped (Similar to /h toggle, but you can't toggle them back on)
 
 ## Clear Command Extended
-> `/h toggle [player]`
+> `/h toggle [player]`  
 > permission: `particlehats.command.clear_other`
 >
 > Disables all active particles for the target player
 
-
+## Set Particle
+> `/h set [player] [particle] [type] [location] [speed] [animated] [frequency]`  
+> permission: `particlehats.command.set`
+>
+> @player: The player that will receive a new particle  
+> @type: The [type](Types) of particle to set  
+> @location: The location to set relative to the player  
+> @speed: The speed of the particle (Some particles will have random colors at speed:1)  
+> @animated: (true or false) Some particle types support animations  
+> @frequency: Set how often this particle is displayed (default is 2 ticks)  
+>
+> Creates a new particle with all the above properties and assigns it to the target player
 
 ***
 ### /h set [player] [particle] [type] [location] [speed] [animated] [frequency]
