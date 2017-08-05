@@ -35,9 +35,14 @@
 >
 > Toggles any particles you have equipped on / off
 
-### /h toggle
-Toggles any particles a player has equipped on/off
-***
+###### [Content ▲](#content)
+
+## Toggle Particles Extended
+> `/h toggle [player]`  
+> permission: particlehats.command.toggle_other
+>
+> Toggle the target players equipped particles on / off
+
 ### /h toggle [player]
 ```
 @player - The player you want to toggle particles for  
