@@ -5,7 +5,7 @@
 > * [List Command](#supported-particles)
 > * [Toggle Command](#toggle-particles)
 > * [Clear Command](#clear-command)
-> * [Set Particle]](#set-particle)
+> * [Set Particle](#set-particle)
 
 ## Main Command
 > `/h`  
