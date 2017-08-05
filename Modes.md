@@ -1,26 +1,18 @@
 Modes determine when a particle should be displayed
 
-### Active
-```
-mode: active
-```
-This particle is always displayed.
-***
-### When_Moving
-```
-mode: when_moving
-```
-This particle will be displayed while the player is moving.
-***
-### When_Afk
-```
-mode: when_afk
-```
-This particle will be displayed while the player is afk.
-***
-### When_Peaceful
-```
-mode: when_peaceful
-```
-This particle will continue to display until the player engages in pvp.
-This mode has several flags that can be toggled in the config.
+## Always display particles
+> mode: `active`
+>
+> Always display particles for this player
+
+## Only when we're moving
+> mode: `when_moving`
+>
+> Only display particles when the player is moving  
+> You can change how long it takes particles to display inside [config.yml](#Config)
+
+## Only when we're afk
+> mode: `when_afk`
+>
+> Only display particles when the player is afk
+> You can change how long it takes particles to display inside [config.yml](#Config)
