@@ -8,6 +8,7 @@
 > * [Set Particle](#set-particle)
 > * [Create Menus](#create-menu)
 > * [Edit Menu](#edit-menu)
+> * [Open Menu](#open-menu)
 
 ## Main Command
 > `/h`  
@@ -104,10 +105,8 @@
 >
 > \* When giving players the permission to open specific menus make sure to include .yml in your permission. Example: `particlehats.command.open.vip.yml`
 
-### /h open [player] [menu name] or [page number]
-```
-@player - The player that will open the menu
-@menu name - The name of the menu you wish to open
-@page number - The page this menu is on
-```
-Opens the menu at the given position for the player
+## Open Menu Extended
+> `/h open [player] [menu name]` or `[page number]`  
+> permission: `particlehats.command.open_other`
+>
+> Opens the specific menu for the target player
