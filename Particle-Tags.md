@@ -53,6 +53,17 @@ Each item that you display in your menus gui will have several values that you c
 >
 > Set which [type](Types) of effect to display for this particle
 
+## Particle Location
+> `location: head`
+>
+> Supported Locations:  
+> - Head  
+> - Waist  
+> - Feet  
+> These locations are all affected by the particles [offset](#particle-offset) as well.
+>
+> Set where this particle will display around the player.
+
 ***
 ### location [String]
 @"Head" - Displays particles around the players head.  
