@@ -8,4 +8,4 @@
 * [Actions](Actions)
 * [Modes](Modes)
 * [Types](Types)
-* [Locations](Particle-Tags#particle-locations)
+* [Locations](Particle-Tags#particle-location)
