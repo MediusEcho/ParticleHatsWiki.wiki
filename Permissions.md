@@ -23,6 +23,8 @@
 ## World Permission
 > `particlehats.world.[world name]`  
 > When you enable world restriction in `config.yml` only players with this permission can use particles in that world.
+>
+> Make sure `defaults.check_world_permission` is set to `true` in [config.yml](config.yml) before using this permission
 
 ## Commands:
 > `particlehats.command.[command name]`  
