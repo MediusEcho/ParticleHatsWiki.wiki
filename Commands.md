@@ -69,7 +69,7 @@
 >
 > Creates a new particle with all the above properties and assigns it to the target player.  
 >
-> * = Optional arguments. The command will work as intended without them. If you choose to add them they need to be in order as above.
+> \* = Optional arguments. The command will work as intended without them. If you choose to add them they need to be in order as above.
 ### /h create [menu name]
 ```
 @menu name - The name of the new menu you are creating  
