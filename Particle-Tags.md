@@ -29,6 +29,12 @@ Each item that you display in your menus gui will have several values that you c
 > ```
 > Gives this particle a description that will display under their display name
 
+## Permission
+> `permission: vip`
+>
+> Give this particle a specific permission. Defaults to `all` is nothing is set
+> [more info](Permissions#specific-particles)
+
 ### permission [String]
 Particles will have a permission of "particlehats.particle.all" by default. This tag will override that permission.
 You only need to set the last part of the permission here, so if the permission was "particlehats.particle.vip" then you would only need to set the permission as "vip".
