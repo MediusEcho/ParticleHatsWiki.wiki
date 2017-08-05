@@ -7,6 +7,7 @@
 > * [Clear Command](#clear-command)
 > * [Set Particle](#set-particle)
 > * [Create Menus](#create-menu)
+> * [Edit Menu](#edit-menu)
 
 ## Main Command
 > `/h`  
@@ -83,12 +84,14 @@
 >
 > Creates a new menu and opens the menu editor for editing
 
-### /h edit [menu name]
-```
-@menu name - The name of the menu you wish to start editing
-```
-Opens the menu editor for the menu you choose
-***
+## Edit Menu
+> `/h edit [menu name]`  
+> permission: `particlehats.command.edit`: Gives the player permission to edit every menu  
+> permission: `particlehats.command.edit.[menu name]`: Gives the player permission to only edit this menu
+>
+> Opens the menu editor for this menu
+
+###### [Content ▲](#content)
 ### /h open [menu name] or [page number]
 ```
 @menu name - The name of the menu you wish to open
