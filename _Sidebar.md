@@ -9,3 +9,7 @@
 * [Modes](Modes)
 * [Types](Types)
 * [Locations](Particle-Tags#particle-location)
+
+### Configuration
+* [Config](config.yml)
+* [Messages](messages.yml)
