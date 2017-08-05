@@ -22,7 +22,7 @@ Each permission this plugin uses:
 
 ## World Permission
 > `particlehats.world.[world name]`  
-> When you enable world restriction in `config.yml` only players with this permission can use particles in that world
+> When you enable world restriction in `config.yml` only players with this permission can use particles in that world.
 
 ## Commands:
 ```
