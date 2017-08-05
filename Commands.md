@@ -6,6 +6,7 @@
 > * [Toggle Command](#toggle-particles)
 > * [Clear Command](#clear-command)
 > * [Set Particle](#set-particle)
+> * [Create Menus](#create-menu)
 
 ## Main Command
 > `/h`  
@@ -51,6 +52,8 @@
 >
 > Disables all active particles the player has equipped (Similar to /h toggle, but you can't toggle them back on)
 
+###### [Content ▲](#content)
+
 ## Clear Command Extended
 > `/h toggle [player]`  
 > permission: `particlehats.command.clear_other`
@@ -71,12 +74,15 @@
 > Creates a new particle with all the above properties and assigns it to the target player.  
 >
 > \* = Optional arguments. The command will work as intended without them. If you choose to add them they need to be in order as above.
-### /h create [menu name]
-```
-@menu name - The name of the new menu you are creating  
-```
-Creates a new menu and opens it in the menu editor.
-***
+
+###### [Content ▲](#content)
+
+## Create Menu
+> `/h create [menu name]`  
+> permission: `particlehats.command.create`
+>
+> Creates a new menu and opens the menu editor for editing
+
 ### /h edit [menu name]
 ```
 @menu name - The name of the menu you wish to start editing
