@@ -11,5 +11,6 @@
 * [Locations](Particle-Tags#particle-location)
 
 ### Configuration
-* [Config](config.yml)
-* [Messages](messages.yml)
+* [Config.yml](config.yml)
+* [Messages.yml](messages.yml)
+* [Particles.yml](particles.yml)
