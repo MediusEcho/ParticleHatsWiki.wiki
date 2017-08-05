@@ -8,6 +8,15 @@ Each permission this plugin uses:
 > `particlehats.particle.[name]`  
 > You have the option to give particles a unique permission when creating them. You can use this to give players
 > permission for a specific particle.
+>
+> Example  
+> ```
+> items:  
+>   "10":
+>     id: REDSTONE
+>     particle: reddust
+>     permission: vip
+> ```
 
 ***  
 ## Commands:
