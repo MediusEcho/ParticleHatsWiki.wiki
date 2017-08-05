@@ -20,7 +20,10 @@ Each permission this plugin uses:
 >
 > Every particle has a `permission` tag assigned to them, if you do not specify this property it will default to `all`
 
-***  
+## World Permission
+> `particlehats.world.[world name]  
+> When you enable world restriction in `config.yml` only players with this permission can use particles in that world
+
 ## Commands:
 ```
 - particlehats.command.h (/h)  
