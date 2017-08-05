@@ -48,11 +48,11 @@ Each item that you display in your menus gui will have several values that you c
 > ```
 > Adds a description to the end of the existing description if this player does not have permission for this particle.
 
-### [type](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types) [String]
-Sets which type will be displayed
-```
-type: Halo
-```
+## Particle Types
+> `type: halo`
+>
+> Set which [type](Types) of effect to display for this particle
+
 ***
 ### location [String]
 @"Head" - Displays particles around the players head.  
