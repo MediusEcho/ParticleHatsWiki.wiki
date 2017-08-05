@@ -9,13 +9,13 @@ Modes determine when a particle should be displayed
 > mode: `when_moving`
 >
 > Only display particles when the player is moving  
-> You can change how long it takes particles to display inside [config.yml](#Config)
+> You can change how long it takes particles to display inside [config.yml](config.yml)
 
 ## Only when we're afk
 > mode: `when_afk`
 >
 > Only display particles when the player is afk
-> You can change how long it takes particles to display inside [config.yml](#Config)
+> You can change how long it takes particles to display inside [config.yml](config.yml)
 
 ## Only when we're peaceful
 > mode: `when_peaceful`
