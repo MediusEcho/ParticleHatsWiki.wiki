@@ -1,5 +1,3 @@
-Each permission this plugin uses:
-
 ## Every Particle
 > `particlehats.particle.all`  
 > Gives the player permission for every particle / hat you create
