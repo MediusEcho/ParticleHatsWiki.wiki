@@ -16,3 +16,8 @@ Modes determine when a particle should be displayed
 >
 > Only display particles when the player is afk
 > You can change how long it takes particles to display inside [config.yml](#Config)
+
+## Only when we're peaceful
+> mode: `when_peaceful`
+>
+> Similar to `active` except particles are disabled when a player engages in pvp
