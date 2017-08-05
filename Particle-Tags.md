@@ -101,32 +101,42 @@ Each item that you display in your menus gui will have several values that you c
 > When players click on a particle, the particles action will execute. Depending on what you set, a wide range of actions can occur. By default `equip` is set.  
 > [Here](Actions) is a list of actions you can select from.
 
-### [mode](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes) [String]
-Sets when this particle should be displayed.
-```
-mode: Active
-```
-***
-### block-data [String, Integer]
-@String - The name of the material  
-@Integer - The damage-value of the material
-Sets the block-data that will be displayed. Only support a few particles. Each particle that supports block-data will say so in /h list.
-```
-block-data:
-  id: STONE (the id, or name, of the item you want to use)
-  damage-value: 0
-```
-### animated [Boolean]
-Sets whether or not this particles type is animated.
-```
-animated: true
-```
-***
-### command [String]
-@String - The command the player will execute  
-Sets which command you want the player to execute.
-```
-command: 'h help'
-```
-### node
-Nodes are secondary particles that can be set the same way as above. Each node can also contain a node. So there is an endless amount of particles that can be configured. Each node takes the same tags stated above.
+## Particle Mode
+> `mode: active`
+>
+> Modes change how particles are displayed. The default mode `active` will always display the particle.  
+> There are several [modes](Modes) to choose from.
+
+## Block Data
+> ```
+> block-data:  
+> id: WOOL  
+> damage-value: 0
+> ```
+>
+> Some particles will display pieces of a block. You can specify which block they use.
+
+## Animations
+> `animated: true`
+>
+> Some [types](Types) will have custom animations. You can choose to use those animations, or display the particle all at once.
+
+## Command
+> `command: "h help"`
+>
+> When you have set the particles [action](#particle-action) to `command`. You will need to provide a command to execute
+
+## Nodes
+> Nodes are secondary particles that will display alongside their parent particles.  
+> You can create complex groups of particles using this tool.
+>
+> Nodes can even have their own nodes allowing you to create nested particles inside one item.  
+> Example:
+> ```
+> items:  
+>   "10":  
+>     particle: reddust  
+>     node:  
+>       particle: happyVillager
+>       node:
+>         particle: angryVillager
