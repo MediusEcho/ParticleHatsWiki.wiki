@@ -50,6 +50,8 @@ Each item that you display in your menus gui will have several values that you c
 > ```
 > Gives this particle a description that will display under their display name
 
+###### [Content ▲](#content)
+
 ## Permission
 > `permission: vip`
 >
@@ -62,6 +64,8 @@ Each item that you display in your menus gui will have several values that you c
 > Sends this message to the player equipping the particle if they don't have permission.  
 > Defaults to the message in `messages.yml` if left blank.
 
+###### [Content ▲](#content)
+
 ## Permission Denied Description
 > ```
 > no-permission-lore:  
@@ -73,6 +77,8 @@ Each item that you display in your menus gui will have several values that you c
 > `type: halo`
 >
 > Set which [type](Types) of effect to display for this particle
+
+###### [Content ▲](#content)
 
 ## Particle Location
 > `location: head`
@@ -90,6 +96,8 @@ Each item that you display in your menus gui will have several values that you c
 >
 > Fine tune where your particles are displayed relative to their location
 
+###### [Content ▲](#content)
+
 ## Particle Speed
 > `speed: 0`
 >
@@ -101,6 +109,8 @@ Each item that you display in your menus gui will have several values that you c
 > `count: 1`
 >
 > By default only 1 particle is displayed at a time. This is usually fine when the particle is displaying at 2 ticks. Sometimes you need more particles to display each tick, adjust this to your liking.
+
+###### [Content ▲](#content)
 
 ## Particle Color
 > ```
@@ -116,6 +126,8 @@ Each item that you display in your menus gui will have several values that you c
 >
 > If you have opted to use an economy with this plugin, you can set how much this particle will cost to purchase.
 
+###### [Content ▲](#content)
+
 ## Particle Action
 > `action: equip`
 >
@@ -127,6 +139,8 @@ Each item that you display in your menus gui will have several values that you c
 >
 > Modes change how particles are displayed. The default mode `active` will always display the particle.  
 > There are several [modes](Modes) to choose from.
+
+###### [Content ▲](#content)
 
 ## Block Data
 > ```
@@ -141,6 +155,8 @@ Each item that you display in your menus gui will have several values that you c
 > `animated: true`
 >
 > Some [types](Types) will have custom animations. You can choose to use those animations, or display the particle all at once.
+
+###### [Content ▲](#content)
 
 ## Command
 > `command: "h help"`
