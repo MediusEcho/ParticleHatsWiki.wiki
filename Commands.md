@@ -1,3 +1,8 @@
+## Content
+> * [Base Command](#main-command)
+
+## Main Command
+> `/h`
 
 ### /h
 Opens the first menu located in menu_index.yml
