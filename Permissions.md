@@ -27,3 +27,5 @@ Each permission this plugin uses:
 ## Commands:
 > `particlehats.command.[command name]`  
 > Gives the player permission to use this command
+>
+> [List of available commands](Commands)
