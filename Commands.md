@@ -63,26 +63,13 @@
 > @player: The player that will receive a new particle  
 > @type: The [type](Types) of particle to set  
 > @location: The location to set relative to the player  
-> @speed: The speed of the particle (Some particles will have random colors at speed:1)  
-> @animated: (true or false) Some particle types support animations  
-> @frequency: Set how often this particle is displayed (default is 2 ticks)  
+> @*speed: The speed of the particle (Some particles will have random colors at speed:1)  
+> @*animated: (true or false) Some particle types support animations  
+> @*frequency: Set how often this particle is displayed (default is 2 ticks)  
 >
-> Creates a new particle with all the above properties and assigns it to the target player
-
-***
-### /h set [player] [particle] [type] [location] [speed] [animated] [frequency]
-```
-@player - The player you are setting  
-@particle - The name of the particle you wish to set  
-@type - The type of particle you wish to use #Link  
-@location - The location this particle will be displayed relative to the player 
-@speed - Sets the speed of this particle. Some particles will have random colors with a speed of 1
-@animated - Some types will have animations that you can enable usage is (true | false)
-@frequency - Set how often this particle is displayed. Default value can be set in config.yml
-``` 
-Creates a new particle with the 3 properties above and assigns it to the player.  
-\* speed, animated, & frequency are optional arguments. The command will work as intended if you don't include them. If you choose to include those arguments, they need to be added as seen above
-***
+> Creates a new particle with all the above properties and assigns it to the target player.  
+>
+> * = Optional arguments. The command will work as intended without them. If you choose to add them they need to be in order as above.
 ### /h create [menu name]
 ```
 @menu name - The name of the new menu you are creating  
