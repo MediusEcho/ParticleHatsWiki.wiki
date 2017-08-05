@@ -3,6 +3,7 @@
 > * [Help Command](#help)
 > * [Reload Command](#reload)
 > * [List Command](#supported-particles)
+> * [Toggle Command](#toggle-particles)
 
 ## Main Command
 > `/h`  
@@ -28,9 +29,12 @@
 >
 > Opens a gui menu that lists all particles that are supported by your server version.
 
-### /h list
-Opens a menu that lists all supported particles for your server version. It will also provide any additional information about that particle.
-***
+## Toggle Particles
+> `/h toggle`  
+> permission: `particlehats.command.toggle`
+>
+> Toggles any particles you have equipped on / off
+
 ### /h toggle
 Toggles any particles a player has equipped on/off
 ***
