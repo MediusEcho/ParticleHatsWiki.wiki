@@ -1,4 +1,25 @@
 Each item that you display in your menus gui will have several values that you can change to your liking
+## Content
+> * [ID](#particle-id)
+> * [Damage Value](#damage-value)
+> * [Particles](#particles)
+> * [Display Name](#display-name)
+> * [Descriptions](#particle-description)
+> * [Permissions](#permission)
+> * [Permission Denied](#permission-denied)
+> * [Permission Description](#permission-denied-description)
+> * [Types](#particle-types)
+> * [Offset](#particle-offset)
+> * [Speed](#particle-speed)
+> * [Count](#particle-count)
+> * [Colors](#particle-color)
+> * [Price](#particle-price)
+> * [Actions](#particle-action)
+> * [Modes](#particle-mode)
+> * [Block Data](#block-data)
+> * [Animations](#animations)
+> * [Command](#command)
+> * [Nodes](#nodes)
 
 ## Particle ID
 > `id: REDSTONE`
