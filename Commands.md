@@ -1,6 +1,8 @@
 ## Content
 > * [Base Command](#main-command)
-> * [Help](#help)
+> * [Help Command](#help)
+> * [Reload Command](#reload)
+> * [List Command](#supported-particles)
 
 ## Main Command
 > `/h`  
@@ -14,9 +16,18 @@
 >
 > Shows all available commands in-game
 
-### /h reload
-Reloads all configuration files this plugin uses
-***
+## Reload
+> `/h reload`  
+> permission: `particlehats.command.reload`
+>
+> Reloads any changes made to the plugin
+
+## Supported Particles
+> `/h list`  
+> permission: `particlehats.command.list`
+>
+> Opens a gui menu that lists all particles that are supported by your server version.
+
 ### /h list
 Opens a menu that lists all supported particles for your server version. It will also provide any additional information about that particle.
 ***
