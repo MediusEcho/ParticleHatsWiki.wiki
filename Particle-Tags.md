@@ -64,61 +64,43 @@ Each item that you display in your menus gui will have several values that you c
 >
 > Set where this particle will display around the player.
 
-***
-### location [String]
-@"Head" - Displays particles around the players head.  
-@"Waist" - Displays particles around the players waist.  
-@"Feet" - Displays particles around the players feet.  
-Sets where each particle should be displayed.
-```
-location: Head
-```
-***
-### offset [Double]
-@Double - Change how high or low particles are displayed relative to their location.
-Allows for finer control of where particles are displayed.
-```
-offset: 0.0
-```
-***
-### speed [Integer]
-Sets how fast particles move. Some particles will display random colors with a speed of 1.
-```
-speed: 0
-```
-***
-### Count [Integer]
-Sets how many particles are displayed each tick for this particle
-```
-count: 1
-```
-***
-### Color [r, g, b]
-@r - The red color value  
-@g - The green color value  
-@b - The blue color value  
-Sets the color of this particle. Only certain particles will allow custom colors. Each particle that supports color will say so in /h list.
+## Particle Offset
+> `offset: 0.0`
+>
+> Fine tune where your particles are displayed relative to their location
 
-```
-color:
-  r: 255
-  g: 255
-  b: 255
-```
-***
-### price [Integer]
-Sets how much this particle will cost. Only works if Vault or Experience are enabled in the config.
-```
-price: 100
-```
-***
-### [action](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions) [String]
-@String - The action this particle will execute
-Sets what kind of action this particle will execute.
-```
-action: Equip
-```
-***
+## Particle Speed
+> `speed: 0`
+>
+> Change how fast your particle behaves.  
+> Some particles change color with a speed of 1, others just go crazy.  
+> Use with caution.
+
+## Particle Count
+> `count: 1`
+>
+> By default only 1 particle is displayed at a time. This is usually fine when the particle is displaying at 2 ticks. Sometimes you need more particles to display each tick, adjust this to your liking.
+
+## Particle Color
+> ```
+> color:  
+> r: 255  
+> g: 255  
+> b: 255
+> ```
+> For the few particles that support color you can adjust their r, g, & b values to create any color combination. If you use `/h list`, particles that support color will let you know.
+
+## Particle Price
+> `price: 10`
+>
+> If you have opted to use an economy with this plugin, you can set how much this particle will cost to purchase.
+
+## Particle Action
+> `action: equip`
+>
+> When players click on a particle, the particles action will execute. Depending on what you set, a wide range of actions can occur. By default `equip` is set.  
+> [Here](Actions) is a list of actions you can select from.
+
 ### [mode](https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes) [String]
 Sets when this particle should be displayed.
 ```
