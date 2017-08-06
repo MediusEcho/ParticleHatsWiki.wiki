@@ -70,7 +70,7 @@ Each item that you display in your menus gui will have several values that you c
 ## Permission Denied Description
 > ```
 > no-permission-lore:  
-> - "&cThis particle is for vip only"
+> - "&4You don't have permission for this hat"
 > ```
 > Adds a description to the end of the existing description if this player does not have permission for this particle.
 
