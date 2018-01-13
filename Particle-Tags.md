@@ -174,7 +174,10 @@ Each item that you display in your menus gui will have several values that you c
 > items:  
 >   "10":  
 >     particle: reddust  
+>     additional properties...  
 >     node:  
->       particle: happyVillager
->       node:
->         particle: angryVillager
+>       particle: happyVillager  
+>       additional properties...  
+>       node:  
+>         particle: angryVillager  
+>         additional properties...
