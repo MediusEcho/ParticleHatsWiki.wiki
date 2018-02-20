@@ -94,11 +94,11 @@ Each item that you display in your menus gui will have several values that you c
 
 ## Particle Offset
 > ```
-offset:  
-  x: 0.0  
-  y: 0.0  
-  z: 0.0
-```
+> offset:  
+>   x: 0.0  
+>   y: 0.0  
+>   z: 0.0
+> ```
 >
 > Fine tune where your particles are displayed relative to their location
 
