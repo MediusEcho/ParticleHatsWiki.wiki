@@ -62,7 +62,7 @@ If you are editing a particles type through the config file then make sure to in
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type will display 3 lines that vertically wrap around the player.
-![Helix](http://i.imgur.com/BCNIXtN.png)
+![Helix](https://i.imgur.com/M1tcU8U.png)
 ***
 ### Fixed Halo (Fixed_Halo)
 > type: `fixed_halo`  
