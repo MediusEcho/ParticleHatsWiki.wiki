@@ -5,7 +5,7 @@ If you are changing the type through the menu editor, you can easily switch mode
 If you are editing a particles type through the config file then make sure to include 'animated: <true|false>' to choose between loop and single mode. This value will automatically get added if you edit the particle through the in-game editor.
 ***
 ## Halo / Fixed Halo
-> type: `halo` or `fixed_halo` 
+> type: `halo` or `fixed_halo`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type displays a ring of particles around the player. Changing the location will affect where this type is displayed.
@@ -68,3 +68,8 @@ If you are editing a particles type through the config file then make sure to in
 > type: `creeper_face`  
 > Displays a creepers face above the players head
 ![Fixed Halo](https://i.imgur.com/v9uHlty.png)
+## Angel Wings
+> type: `angel_wings`  
+> Displays angel wings on the players back
+![Trail](https://i.imgur.com/sXGJowd.png)
+***
