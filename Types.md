@@ -36,7 +36,7 @@ If you are editing a particles type through the config file then make sure to in
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type displays 3 rows of particles that arch over the players head. This type will also rotate with the player.
-![Arch](http://i.imgur.com/TLD78su.png)
+![Arch](https://i.imgur.com/hSx4Qon.png)
 ***
 ## Atom
 > type: `atom`  
