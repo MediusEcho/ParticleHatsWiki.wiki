@@ -64,7 +64,7 @@ If you are editing a particles type through the config file then make sure to in
 > This type will display 3 lines that vertically wrap around the player.
 ![Helix](https://i.imgur.com/M1tcU8U.png)
 ***
-### Creeper Face
+## Creeper Face
 > type: `creeper_face`  
 > Displays a creepers face above the players head
 ![Fixed Halo](https://i.imgur.com/v9uHlty.png)
@@ -73,3 +73,10 @@ If you are editing a particles type through the config file then make sure to in
 > Displays angel wings on the players back
 ![Trail](https://i.imgur.com/sXGJowd.png)
 ***
+## Susanoo
+> type `susanoo`
+![Susanoo](https://i.imgur.com/jwZtXgj.png)
+***
+## Tornado
+> type `tornado`
+![Tornado](https://i.imgur.com/WqUkN5K.png)
