@@ -93,7 +93,10 @@ Each item that you display in your menus gui will have several values that you c
 > Set where this particle will display around the player.
 
 ## Particle Offset
-> `offset: 0.0`
+> ```offset:  
+  x: 0.0  
+  y: 0.0  
+  z: 0.0```
 >
 > Fine tune where your particles are displayed relative to their location
 
