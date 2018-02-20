@@ -43,7 +43,7 @@ If you are editing a particles type through the config file then make sure to in
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type displays 3 rings around the player in an Atom shape.
-![Atom](http://i.imgur.com/Ve5BULb.png)
+![Atom](https://i.imgur.com/hlCAHO6.png)
 ***
 ## Sphere
 > type: `sphere`  
