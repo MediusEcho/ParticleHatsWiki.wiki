@@ -29,7 +29,7 @@ If you are editing a particles type through the config file then make sure to in
 ## Vortex
 > type: `vortex`  
 > Supports Animations, use `animated: true` in your particle to enable  
-![Vortex](http://i.imgur.com/PzPJAUN.png)
+![Vortex](http://i.imgur.com/qHed868.png)
 ***
 ## Arch
 > type: `arch`  
