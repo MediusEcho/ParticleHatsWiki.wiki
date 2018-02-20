@@ -55,7 +55,7 @@ If you are editing a particles type through the config file then make sure to in
 ## Crystal
 > type: `crystal`  
 > This type will display a crystal above the players head. It will also follow any head movements to always remain above the player.
-![Crystal](http://i.imgur.com/Y7ue1iV.png)
+![Crystal](https://i.imgur.com/tFH0JxL.png)
 ***
 ## Helix
 > type: `helix`  
