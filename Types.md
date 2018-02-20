@@ -9,22 +9,22 @@ If you are editing a particles type through the config file then make sure to in
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type displays a ring of particles around the player. Changing the location will affect where this type is displayed.
-![Halo](http://i.imgur.com/oZEGqur.png)
+![Halo](https://i.imgur.com/vhcOKyH.png)
 ***
 ## Trail
 > type: `trail`  
 > This type displays random particles in a close group. Changing the location will affect where this type is displayed.
-![Trail](http://i.imgur.com/LPcKJL3.png)
+![Trail](https://i.imgur.com/QQpzlss.png)
 ***
 ## Cape
 > type: `cape`  
 > This type will display a cape on the players back, and will rotate as the player rotates.
-![Cape](http://i.imgur.com/FFFBkjQ.png)
+![Cape](https://i.imgur.com/VFhPC5n.png)
 ***
 ## Wings
 > type: `wings`  
 > This type will display wings on the players back, and will rotate as the player rotates.
-![Wings](http://i.imgur.com/kpY3id3.png)
+![Wings](https://i.imgur.com/Fd09SZO.png)
 ***
 ## Vortex
 > type: `vortex`  
