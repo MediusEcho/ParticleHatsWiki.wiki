@@ -8,7 +8,8 @@ If you are editing a particles type through the config file then make sure to in
 > type: `halo` or `fixed_halo`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
-> This type displays a ring of particles around the player. Changing the location will affect where this type is displayed.
+> This type displays a ring of particles around the player. Changing the location will affect where this type is displayed.  
+
 ![Halo](https://i.imgur.com/vhcOKyH.png)
 ***
 ## Trail
