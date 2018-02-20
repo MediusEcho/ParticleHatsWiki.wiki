@@ -50,7 +50,7 @@ If you are editing a particles type through the config file then make sure to in
 > Supports Animations, use `animated: true` in your particle to enable  
 >
 > This type displays a complete sphere around the player.
-![Sphere](http://i.imgur.com/8eb6mKt.png)
+![Sphere](https://i.imgur.com/UQQZdJC.png)
 ***
 ## Crystal
 > type: `crystal`  
