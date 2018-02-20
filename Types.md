@@ -14,7 +14,8 @@ If you are editing a particles type through the config file then make sure to in
 ***
 ## Trail
 > type: `trail`  
-> This type displays random particles in a close group. Changing the location will affect where this type is displayed.
+> This type displays random particles in a close group. Changing the location will affect where this type is displayed.  
+
 ![Trail](https://i.imgur.com/QQpzlss.png)
 ***
 ## Cape
@@ -39,48 +40,57 @@ If you are editing a particles type through the config file then make sure to in
 > type: `arch`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
-> This type displays 3 rows of particles that arch over the players head. This type will also rotate with the player.
+> This type displays 3 rows of particles that arch over the players head. This type will also rotate with the player.  
+
 ![Arch](https://i.imgur.com/hSx4Qon.png)
 ***
 ## Atom
 > type: `atom`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
-> This type displays 3 rings around the player in an Atom shape.
+> This type displays 3 rings around the player in an Atom shape.  
+
 ![Atom](https://i.imgur.com/hlCAHO6.png)
 ***
 ## Sphere
 > type: `sphere`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
-> This type displays a complete sphere around the player.
+> This type displays a complete sphere around the player.  
+
 ![Sphere](https://i.imgur.com/UQQZdJC.png)
 ***
 ## Crystal
 > type: `crystal`  
-> This type will display a crystal above the players head. It will also follow any head movements to always remain above the player.
+> This type will display a crystal above the players head. It will also follow any head movements to always remain above the player.  
+
 ![Crystal](https://i.imgur.com/tFH0JxL.png)
 ***
 ## Helix
 > type: `helix`  
 > Supports Animations, use `animated: true` in your particle to enable  
 >
-> This type will display 3 lines that vertically wrap around the player.
+> This type will display 3 lines that vertically wrap around the player.  
+
 ![Helix](https://i.imgur.com/M1tcU8U.png)
 ***
 ## Creeper Face
 > type: `creeper_face`  
-> Displays a creepers face above the players head
+> Displays a creepers face above the players head  
+
 ![Fixed Halo](https://i.imgur.com/v9uHlty.png)
 ## Angel Wings
 > type: `angel_wings`  
-> Displays angel wings on the players back
+> Displays angel wings on the players back  
+
 ![Trail](https://i.imgur.com/sXGJowd.png)
 ***
 ## Susanoo
-> type `susanoo`
+> type `susanoo`  
+
 ![Susanoo](https://i.imgur.com/jwZtXgj.png)
 ***
 ## Tornado
-> type `tornado`
+> type `tornado`  
+
 ![Tornado](https://i.imgur.com/WqUkN5K.png)
