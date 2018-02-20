@@ -19,17 +19,20 @@ If you are editing a particles type through the config file then make sure to in
 ***
 ## Cape
 > type: `cape`  
-> This type will display a cape on the players back, and will rotate as the player rotates.
+> This type will display a cape on the players back, and will rotate as the player rotates.  
+
 ![Cape](https://i.imgur.com/VFhPC5n.png)
 ***
 ## Wings
 > type: `wings`  
-> This type will display wings on the players back, and will rotate as the player rotates.
+> This type will display wings on the players back, and will rotate as the player rotates.  
+
 ![Wings](https://i.imgur.com/Fd09SZO.png)
 ***
 ## Vortex
 > type: `vortex`  
 > Supports Animations, use `animated: true` in your particle to enable  
+
 ![Vortex](http://i.imgur.com/qHed868.png)
 ***
 ## Arch
