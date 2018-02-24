@@ -169,6 +169,13 @@ Each item that you display in your menus gui will have several values that you c
 >
 > When you have set the particles [action](#particle-action) to `command`. You will need to provide a command to execute
 
+## Tracking
+> `tracking:` accepts the the following values: `Track_Nothing` `Track_Head_Movement` `Track_Body_Movement`
+>
+> Lets this particle know how it will display relative to the players movement
+
+###### [Content ▲](#content)
+
 ## Nodes
 > Nodes are secondary particles that will display alongside their parent particles.  
 > You can create complex groups of particles using this tool.
