@@ -20,6 +20,7 @@ Each item that you display in your menus gui will have several values that you c
 > * [Block Data](#block-data)
 > * [Animations](#animations)
 > * [Command](#command)
+> * [Tracking](#tracking)
 > * [Nodes](#nodes)
 
 ## Particle ID
