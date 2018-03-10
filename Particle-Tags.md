@@ -122,9 +122,9 @@ Each item that you display in your menus gui will have several values that you c
 ## Particle Color
 > ```
 > color:  
-> r: 255  
-> g: 255  
-> b: 255
+>   r: 255  
+>   g: 255  
+>   b: 255
 > ```
 > For the few particles that support color you can adjust their r, g, & b values to create any color combination. If you use `/h list`, particles that support color will let you know.
 
