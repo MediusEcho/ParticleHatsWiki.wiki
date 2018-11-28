@@ -51,7 +51,7 @@
 ### Clean Trail
 > type: `clean_trail`
 
-### Title (Experimental
+### Title (Experimental)
 > type: `title`
 
 ### Custom
