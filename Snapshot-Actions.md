@@ -53,7 +53,7 @@
 ### Mimic (Right Click Only)
 > action: `mimic`
 >
-> This is the default action for Right Click.
+> This is the default action for Right Click.  
 > Performs the left click action.
 
 ### Demo
@@ -64,8 +64,8 @@
 
 ### Purchase Actions
 >
-> action: `purchase_confirm`
-> action: `purchase_deny`
-> action: `purchase_item`
+> action: `purchase_confirm`  
+> action: `purchase_deny`  
+> action: `purchase_item`  
 >
 > See [Purchase Menus](Snapshot-Purchase-Menus)
