@@ -23,3 +23,10 @@
 >
 > @playerID - The UUID of the player
 > @vanished - Hat toggle status, (True to toggle off)
+
+### Using the API
+> Add ParticleHats.jar to your build path in your IDE of choice.  
+> Use by referencing the HatAPI class.  
+> ```
+> HatAPI.isWearingHat(player.getUniqueId());
+> ```
