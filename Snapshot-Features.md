@@ -6,4 +6,5 @@
 > * [Modes](Snapshot-Modes)
 > * [Actions](Snapshot-Actions)
 > * [Types](Snapshot-Types)
+> * [Purchase Menu](Snapshot-Purchase-Menus)
 > * [API](Snapshot-API)
