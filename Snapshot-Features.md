@@ -7,4 +7,5 @@
 > * [Actions](Snapshot-Actions)
 > * [Types](Snapshot-Types)
 > * [Purchase Menu](Snapshot-Purchase-Menus)
+> * [Custom Types](Snapshot-Custom-Types)
 > * [API](Snapshot-API)
