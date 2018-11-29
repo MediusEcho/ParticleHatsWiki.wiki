@@ -8,4 +8,5 @@
 > * [Types](Snapshot-Types)
 > * [Purchase Menu](Snapshot-Purchase-Menus)
 > * [Custom Types](Snapshot-Custom-Types)
+> * [Groups](Snapshot-Groups)
 > * [API](Snapshot-API)
