@@ -15,7 +15,7 @@ Conditions:
 If these conditions aren't met the player will be shown the Insufficient Funds message.
 
 #### Purchase Confirm
-> Simple confirms that the player does want to purchase the specific hat
+> Confirms that the player does want to purchase the specific hat
 
 #### Purchase Deny
 > Returns the player to their previous menu cancelling the purchase
