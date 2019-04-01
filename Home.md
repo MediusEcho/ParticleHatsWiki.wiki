@@ -15,3 +15,4 @@
 
 #### Misc
 - allow players to equip multiple hats at the same time :heavy_check_mark:
+- add a menu that lets players manage their equipped particles [0%]
