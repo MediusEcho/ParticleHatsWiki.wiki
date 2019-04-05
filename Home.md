@@ -6,8 +6,8 @@
 #### MySQL:
 - re-write menu editor to support mysql & yml :heavy_check_mark:
 - load / save menus :heavy_check_mark:
-- save player purchases [0%]
-- save player equipped hats [0%] <- current
+- save player purchases [0%] <- current
+- save player equipped hats :heavy_check_mark:
 - command to add existing .yml menus into a database [0%]
 
 #### Messages
