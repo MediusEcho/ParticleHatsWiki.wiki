@@ -4,17 +4,17 @@
 ## 4.0 Roadmap
 
 #### MySQL:
-- re-write menu editor to support mysql & yml :heavy_check_mark:
-- load / save menus :heavy_check_mark:
-- save player purchases [0%] <- current
-- save player equipped hats :heavy_check_mark:
-- command to add existing .yml menus into a database [0%]
+- [X] re-write menu editor to support mysql & yml
+- [X] load / save menus
+- [ ] save player purchases [0%] <- current
+- [X] save player equipped hats
+- [ ] command to add existing .yml menus into a database [0%]
 
 #### Messages
-- move all editor text & descriptions into messages.yml :heavy_check_mark:
+- [X] move all editor text & descriptions into messages.yml
 
 #### Misc
-- allow players to equip multiple hats at the same time :heavy_check_mark:
-- add a menu that lets players manage their equipped particles [50%]
-- support for animated menus :heavy_check_mark:
-- make purchase menu customization easier
+- [X] allow players to equip multiple hats at the same time
+- [ ] add a menu that lets players manage their equipped particles [50%]
+- [X] support for animated menus
+- [ ] make purchase menu customization easier
