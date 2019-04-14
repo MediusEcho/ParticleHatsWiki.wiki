@@ -6,7 +6,7 @@
 #### MySQL:
 - [X] re-write menu editor to support mysql & yml
 - [X] load / save menus
-- [ ] save player purchases [0%] <- current
+- [X] save player purchases
 - [X] save player equipped hats
 - [ ] command to add existing .yml menus into a database [0%]
 
@@ -17,4 +17,4 @@
 - [X] allow players to equip multiple hats at the same time
 - [ ] add a menu that lets players manage their equipped particles [50%]
 - [X] support for animated menus
-- [ ] make purchase menu customization easier
+- [ ] make purchase menu customization easier <- current
