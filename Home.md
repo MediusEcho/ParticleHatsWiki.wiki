@@ -17,4 +17,4 @@
 - [X] allow players to equip multiple hats at the same time
 - [X] add a menu that lets players manage their equipped particles
 - [X] support for animated menus
-- [ ] make purchase menu customization easier <- current
+- [ ] make purchase menu customization easier
