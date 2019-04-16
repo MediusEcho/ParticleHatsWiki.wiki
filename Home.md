@@ -9,7 +9,7 @@
 - [X] save player purchases
 - [X] save player equipped hats
 - [ ] command to add existing .yml menus into a database [0%]
-- [ ] ability to edit groups
+- [X] ability to edit groups
 
 #### Messages
 - [X] move all editor text & descriptions into messages.yml
