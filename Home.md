@@ -10,7 +10,7 @@
 - [X] save player equipped hats
 - [ ] command to add existing .yml menus into a database
 - [X] ability to edit groups
-- [ ] ability to add / remove custom types
+- [X] ability to add / remove custom types
 
 #### Messages
 - [X] move all editor text & descriptions into messages.yml
