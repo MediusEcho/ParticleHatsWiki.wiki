@@ -21,7 +21,8 @@
 - [X] support for animated menus
 - [ ] make purchase menu customization easier
 
-#### Backwards Compatibility
+#### Compatibility
+- [X] 1.14
 - [X] 1.13
 - [X] 1.12
 - [X] 1.11
