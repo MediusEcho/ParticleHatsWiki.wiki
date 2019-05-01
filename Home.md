@@ -22,4 +22,10 @@
 - [ ] make purchase menu customization easier
 
 #### Backwards Compatibility
-- [ ] Support for versions 1.7 -> 1.12 [60%]
+- [X] 1.13
+- [X] 1.12
+- [X] 1.11
+- [X] 1.10
+- [X] 1.9
+- [X] 1.8
+- [ ] 1.7 
