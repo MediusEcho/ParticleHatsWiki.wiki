@@ -20,3 +20,6 @@
 - [X] add a menu that lets players manage their equipped particles
 - [X] support for animated menus
 - [ ] make purchase menu customization easier
+
+#### Backwards Compatibility
+- [ ] Support for versions 1.7 -> 1.12 [60%]
