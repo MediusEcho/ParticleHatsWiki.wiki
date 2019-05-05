@@ -20,7 +20,7 @@
 - [X] add a menu that lets players manage their equipped particles
 - [X] support for animated menus
 - [ ] make purchase menu customization easier
-- [ ] add support for menu aliases (command shortcuts)
+- [X] add support for menu aliases (command shortcuts)
 
 #### Compatibility
 - [X] 1.14
