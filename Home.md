@@ -8,7 +8,7 @@
 - [X] load / save menus
 - [X] save player purchases
 - [X] save player equipped hats
-- [ ] command to add existing .yml menus into a database
+- [X] command to add existing .yml menus into a database
 - [X] ability to edit groups
 - [X] ability to add / remove custom types
 
