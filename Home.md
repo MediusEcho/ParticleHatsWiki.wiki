@@ -31,4 +31,4 @@
 - [X] 1.10
 - [X] 1.9
 - [X] 1.8
-- [ ] 1.7 
+- [ ] 1.7 - No errors, particles aren't displaying
