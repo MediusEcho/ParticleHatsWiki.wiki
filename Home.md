@@ -27,8 +27,8 @@
 - [X] 1.14
 - [X] 1.13
 - [X] 1.12
-- [X] 1.11 (1.8 -> 1.11) - MySQL error, yml working
+- [X] 1.11 (1.7 -> 1.11) - MySQL error, yml working
 - [X] 1.10
 - [X] 1.9
 - [X] 1.8
-- [ ] 1.7 - No errors, particles aren't displaying
+- [ ] 1.7 - particles aren't displaying
