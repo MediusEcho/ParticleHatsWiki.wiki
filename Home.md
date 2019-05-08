@@ -20,7 +20,7 @@
 - [X] allow players to equip multiple hats at the same time
 - [X] add a menu that lets players manage their equipped particles
 - [X] support for animated menus
-- [ ] make purchase menu customization easier
+- [X] make purchase menu customization easier
 - [X] add support for menu aliases (command shortcuts)
 
 #### Compatibility
