@@ -1,0 +1,1 @@
+ParticleHats includes a built-in menu editor so you never have to open .yml files again.
