@@ -2,6 +2,7 @@
 > * [Menu Item](#menu-item)
 > * [Icons](#icons)
 > * [Labels](#labels)
+> * [Tags](#tags)
 > * [Custom Equip Message](#custom-equip-message)
 > * [Description](#description)
 > * [Permission Description](#permission-description)
@@ -53,6 +54,14 @@
 >
 > Labels let you define a unique identifier for this particle  
 > You can use labels in `/h set [player] [label]` to quickly equip this particle
+
+## Tags
+> ```
+> tags:
+> - arrows
+> ```
+>
+> Mainly used for debugging, but useful for testing out new features. 
 
 ## Custom Equip Message
 > `equip-message: "oooh, shiny"`
