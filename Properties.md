@@ -280,3 +280,14 @@
 >       y: 0
 >       z: 0
 > ```
+
+## Nodes
+> ```
+> nodes:
+>   '1':
+>     # All properties above
+>   '2':
+>     # All properties above
+> ```
+> 
+> Nodes are secondary particles displayed along side the main particle. You can create up to 28 additional nodes. Each node is essentially it's own particle, they support all the properties listed above
