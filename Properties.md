@@ -8,9 +8,25 @@
 > * [Permission](#permission)
 > * [Permission Denied Message](#permission-denied)
 > * [Actions](#actions)
-> *
-> *
-> *
+> * [Display Mode](#display-mode)
+> * [Sound](#sound)
+> * [Potion Effects](#potions)
+> * [Type](#type)
+> * [Location](#location)
+> * [Mode](#mode)
+> * [Animated](#animated)
+> * [Duration](#duration)
+> * [Price](#price)
+> * [Speed](#speed)
+> * [Count](#count)
+> * [Scale](#scale)
+> * [Offset](#offset)
+> * [Random Offset](#random-offsets)
+> * [Angle](#angle)
+> * [Update Frequency](#update-frequency)
+> * [Tracking Method](#tracking-method)
+> * [Particles](#particles)
+> * [Nodes](#nodes)
 
 ## Menu item
 > ```
@@ -116,3 +132,132 @@
 > ```
 >
 > A potion effect will be given to this player when they have the particle equipped
+
+## Type
+> Normal Type  
+> `type: halo`
+>
+> Custom Type  
+> ```
+> type:
+>   id: custom
+>   name: butterfly_wings_colorable
+> ```
+>
+> The [[particle type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] that will be used when displaying particles
+
+## Location
+> `location: head`
+>
+> A starting position for your particle, you can fine-tune it by adjusting it's [offset](#offset)
+
+## Mode
+> `mode: active`
+>
+> [[Modes|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes]] determine when particles are displayed
+
+## Animated
+> `animated: true`
+>
+> Some [[types|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] can be toggled between static & animated
+
+## Duration
+> `duration: 200`
+>
+> If you have given this particle the [[Demo|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#demo]] action then you can define how long this hat will stay equipped
+
+## Price
+> `price: 10`
+>
+> If you have an economy enabled in [[config.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/config.yml]], you can define the price of particles
+
+## Speed
+> `speed: 0`
+>
+> Defines how fast particles are moving
+
+## Count
+> `count: 1`
+>
+> Define how many particles are displayed in each pass.
+
+## Scale
+> `scale: 1.0`
+>
+> Want to make a [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] smaller? change it's scale
+
+## Offset
+> ```
+> offset:
+>   x: 0
+>   y: 0
+>   z: 0
+> ```
+>
+> Granular control of where your particle is displayed, offset is relative to your [Location](#location)
+
+## Random Offset
+> ```
+> random-offset
+>   x: 0
+>   y: 0
+>   z: 0
+> ```
+>
+> After using `offset`, a random offset will be applied to the particle
+
+## Angle
+> ```
+> angle:
+>   x: 0
+>   y: 0
+>   z: 0
+> ```
+>
+> Tweak the angle your particle's [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]]
+
+## Update Frequency
+> `update-frequency: 2`
+>
+> Define how often this particle is displayed. Particles are checked 20 times a second (every server tick), an `update-frequency` of 2 means this particle will be checked every other tick
+
+## Tracking Method
+> `tracking: track_nothing`
+>
+> Some types, such as the [[Cape|]], are designed to display relative to the players direction. others support multiple [[tracking methods|https://github.com/MediusEcho/ParticleHatsWiki/wiki/TrackingMethods]]
+
+## Particles
+> ```
+> particles:
+>   '1':
+>     particle: SWEEP_ATTACK
+> ```
+>
+> Here you can define what particle to display, depending on the [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] picked, you can have multiple particles defined here  
+> Some particles will need additional information to work correctly  
+> Color Data
+> ```
+> particles:
+>   '1':
+>     particle: REDSTONE
+>     color:
+>       r: 255
+>       g: 255
+>       b: 255
+> ```
+>
+> Block Data
+> ```
+> particles:
+>   '1':
+>     particle: FALLING_DUST
+>     block-data: BLUE_WOOL
+> ```
+>
+> Item Data
+> ```
+> particles:
+>   '1':
+>     particle: ITEM_CRACK
+>     item-data: APPLE
+> ```
