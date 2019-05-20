@@ -76,7 +76,7 @@
 > - "&aHere is even more text"
 > ```
 >
-> Give your particles a description. Players will see this when they move their mouse over the item
+> Give your particles a description. Players will see this when they move their mouse over the [item](#menu-item)
 
 ## Permission Description
 > ```
