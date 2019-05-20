@@ -33,10 +33,10 @@ NOTE | note
 PORTAL | portal
 REDSTONE | reddust
 SLIME | slime
-SMOKE_LARGE
-SMOKE_NORMAL
+SMOKE_LARGE | largesmoke
+SMOKE_NORMAL | smoke
 SHOW_SHOVEL
-SNOWBALL
+SNOWBALL | snowballpoof
 SPELL | spell
 SPELL_INSTANT | instantSpell
 SPELL_MOB | mobSpell
