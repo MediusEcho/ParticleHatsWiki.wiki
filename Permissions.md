@@ -3,7 +3,7 @@
 
 ## Specific Particles
 > Every particle you create has the permission `all` set by default  
-> You can change this value from the Menu Builder, or through the menu's .yml file  
+> You can change this value from the [[Menu Editor|https://github.com/MediusEcho/ParticleHatsWiki/wiki/MenuEditor]], or through the menu's .yml file  
 >
 > Please note: If you don't have permissions enabled in [[config.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/config.yml]] then permissions will be ignored
 >
