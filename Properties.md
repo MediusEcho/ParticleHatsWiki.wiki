@@ -149,6 +149,11 @@
 ## Location
 > `location: head`
 >
+> Supported values are  
+> * head
+> * chest
+> * feet
+>
 > A starting position for your particle, you can fine-tune it by adjusting it's [offset](#offset)
 
 ## Mode
@@ -224,7 +229,7 @@
 ## Tracking Method
 > `tracking: track_nothing`
 >
-> Some types, such as the [[Cape|]], are designed to display relative to the players direction. others support multiple [[tracking methods|https://github.com/MediusEcho/ParticleHatsWiki/wiki/TrackingMethods]]
+> Some types, such as the [[Cape|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types#cape]], are designed to display relative to the players direction. others support multiple [[tracking methods|https://github.com/MediusEcho/ParticleHatsWiki/wiki/TrackingMethods]]
 
 ## Particles
 > ```
