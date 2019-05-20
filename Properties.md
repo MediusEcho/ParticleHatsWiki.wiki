@@ -244,6 +244,8 @@
 >       r: 255
 >       g: 255
 >       b: 255
+>     # Size of the REDSTONE particle, only available on 1.13+ servers
+>     size: 1.0
 > ```
 >
 > Block Data
@@ -260,4 +262,21 @@
 >   '1':
 >     particle: ITEM_CRACK
 >     item-data: APPLE
+> ```
+>
+> Item Stack Data
+> ```
+> particles:
+>   '1':
+>     particle: ITEMSTACK
+>     items:
+>     - DIAMOND
+>     - GOLD_INGOT
+>     # How long items stay spawned in the world in ticks (20 = 1 second)
+>     item-duration: 20
+>     item-gravity: true
+>     item-velocity:
+>       x: 0
+>       y: 0
+>       z: 0
 > ```
