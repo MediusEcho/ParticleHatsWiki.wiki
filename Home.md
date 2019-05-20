@@ -1,6 +1,5 @@
 ![ParticleHats Banner](http://i.imgur.com/4kxcOsc.png?1)
 
-***
 ## 4.0 Roadmap
 
 #### MySQL:
