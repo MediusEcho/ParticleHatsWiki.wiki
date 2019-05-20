@@ -52,7 +52,7 @@
 > `label: cool_sword`
 >
 > Labels let you define a unique identifier for this particle  
-> You can use labels in `/h set <label> <player>` to quickly equip this particle
+> You can use labels in `/h set [player] [label]` to quickly equip this particle
 
 ## Custom Equip Message
 > `equip-message: "oooh, shiny"`
