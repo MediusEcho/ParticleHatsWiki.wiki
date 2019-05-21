@@ -13,30 +13,30 @@ Name | Legacy Name | Description
 :---- | :---- | :----
 ITEMSTACK | | Drops items instead of particles
 EMPTY_SPACE | | Does nothing
-BLOCK_CRACK | blockcrack
-BLOCK_DUST | blockdust
-CLOUD | cloud
-CRIT | crit
-CRIT_MAGIC | magicCrit
-DRIP_LAVA | dripLava
-DRIP_WATER | dripWater
-ENCHANTMENT_TABLE | enchantmenttable
-EXPLOSION_HUGE | hugeexplosion
-EXPLOSION_LARGE | largeexplode
-EXPLOSION_NORMAL | explode
-FIREWORKS_SPARK | fireworksspark
-FLAME | flame
-HEART | heart
-ITEM_CRACK | iconcrack
-LAVA | lava
-NOTE | note
-PORTAL | portal
-REDSTONE | reddust
-SLIME | slime
-SMOKE_LARGE | largesmoke
-SMOKE_NORMAL | smoke
+BLOCK_CRACK | blockcrack | Breaking block particles
+BLOCK_DUST | blockdust | Dust from running on top of blocks
+CLOUD | cloud | Cloud from killing entities
+CRIT | crit | Critically damaging an entity
+CRIT_MAGIC | magicCrit | Critical damage with an enchanted weapon
+DRIP_LAVA | dripLava | Lava dripping through a block
+DRIP_WATER | dripWater | Water dripping through a block
+ENCHANTMENT_TABLE | enchantmenttable | Enchantment runes
+EXPLOSION_HUGE | hugeexplosion | Explosion when the Ender Dragon is killed
+EXPLOSION_LARGE | largeexplode | Explosions from Ghast fireballs
+EXPLOSION_NORMAL | explode | Small explosions, usually from spawners
+FIREWORKS_SPARK | fireworksspark | A fireworks rocket trail
+FLAME | flame | From Furnaces, Spawners, & Torches
+HEART | heart | Breeding & taming animals
+ITEM_CRACK | iconcrack | Eating food particles
+LAVA | lava | Fire that shoots out of lava
+NOTE | note | Note block notes
+PORTAL | portal | Particles around a nether portal
+REDSTONE | reddust | Dust from redstone
+SLIME | slime | Particles from jumping Slimes
+SMOKE_LARGE | largesmoke | Smoke from fires
+SMOKE_NORMAL | smoke | Smoke from torches
 SHOW_SHOVEL
-SNOWBALL | snowballpoof
+SNOWBALL | snowballpoof | Thrown snowballs
 SPELL | spell
 SPELL_INSTANT | instantSpell
 SPELL_MOB | mobSpell
@@ -44,9 +44,9 @@ SPELL_MOB_AMBIENT | mobSpellAmbient
 SPELL_WITCH | witchMagic
 SUSPENDED | suspended
 SUSPENDED_DEPTH | depthSuspend
-TOWN_AURA | townaura
-VILLAGER_ANGRY | angryVillager
-VILLAGER_HAPPY | happyVillager
+TOWN_AURA | townaura | Mycelium block particles
+VILLAGER_ANGRY | angryVillager | Attacking a Villager
+VILLAGER_HAPPY | happyVillager | Trading with a Villager
 WATER_BUBBLE | bubble
 WATER_SPLASH | splash
 WATER_WAKE | wake
