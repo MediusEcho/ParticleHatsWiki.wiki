@@ -1,35 +1,35 @@
-Modes let you customize when your particles should be displayed
+Modes tell the plugin when particles should be displayed to players
 
+## Active
+> Always display particles  
 > mode: `active`
->
-> Always display particles
 
+## When Moving
+> Only display particles when the player is moving  
 > mode: `when_moving`
->
-> Only display particles when the player is moving
 
-> mode: `when_afk`
->
+## AFK
 > Only display particles when the player is AFK  
-> You can configure how long the plugin waits in [[config.yml|]]
+> You can configure how long the plugin waits in [[config.yml|]]  
+> mode: `when_afk`
 
-> mode: `when_peaceful`
->
+## Peaceful
 > Particles are always displayed until the player is either attacked, or attacks an entity  
-> You can configure which entities are checked in [[config.yml|]]
+> You can configure which entities are checked in [[config.yml|]]  
+> mode: `when_peaceful`
 
+## Gliding
+> Display particles when the player is using an Elytra  
 > mode: `when_gliding`
->
-> Display particles when the player is using an Elytra
 
+## Sprinting
+> Only display particles when the player is running  
 > mode: `when_sprinting`
->
-> Only display particles when the player is running
 
+## Swimming
+> Only display particles when the player is swimming  
 > mode: `when_swimming`
->
-> Only display particles when the player is swimming
 
+## Flying
+> Only display particles when the player has creative flight  
 > mode: `when_flying`
->
-> Only display particles when the player has creative flight
