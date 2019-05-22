@@ -30,74 +30,88 @@
 > * [Nodes](#nodes)
 
 ## Menu item
+> This defines the item that will appear in your menu
 > ```
 > id: DIAMOND_SWORD  
 > damage-value: 0
 > name: &eHello World
 > ```
 >
-> This defines the item that will appear in your menu
+> ###### [Content ▲](#content)
 
 ## Icons
+> You can define a list of items that will be displayed in your menu. These items will be displayed according to your particles [display mode](#display-mode)  
+> The [menu item](#menu-item) defined above will also be included in this list when the particle is loaded
 > ```
 > icons:
 > - WOODEN_SWORD:0
-> - IRON_SWORD: 0
+> - IRON_SWORD:0
 > - GOLDEN_SWORD:0
 > ```
 >
-> You can define a list of items that will be displayed in your menu. These items will be displayed according to your particles [display mode](#display-mode)  
-> The [menu item](#menu-item) defined above will also be included in this list when the particle is loaded
+> ###### [Content ▲](#content)
 
 ## Labels
+> Labels let you define a unique identifier for this particle  
+> You can use labels in `/h set [player] [label]` to quickly equip this particle  
+>
 > `label: cool_sword`
 >
-> Labels let you define a unique identifier for this particle  
-> You can use labels in `/h set [player] [label]` to quickly equip this particle
+> ###### [Content ▲](#content)
 
 ## Tags
+> Mainly used for debugging, but useful for testing out new features. 
 > ```
 > tags:
 > - arrows
 > ```
 >
-> Mainly used for debugging, but useful for testing out new features. 
+> ###### [Content ▲](#content)
 
 ## Custom Equip Message
+> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global equip message that players will see, but you can define your own for each particle.  
+> Anytime the player uses this particle they'll see a custom equip message  
+>
 > `equip-message: "oooh, shiny"`
 >
-> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global equip message that players will see, but you can define your own for each particle  
-> Anytime the player uses this particle they'll see a custom equip message
+> ###### [Content ▲](#content)
 
 ## Description
+> Give your particles a description. Players will see this when they move their mouse over the [item](#menu-item)
 > ```
 > description:
 > - "&aHere is some text"
 > - "&aHere is even more text"
 > ```
 >
-> Give your particles a description. Players will see this when they move their mouse over the [item](#menu-item)
+> ###### [Content ▲](#content)
 
 ## Permission Description
+> Add a description for players that don't have permission to use this particle
 > ```
 > permission-description:
 > - "&cSorry, but only &eVIP &ccan use this"
 > ```
 >
-> Add a description for players that don't have permission to use this particle
+> ###### [Content ▲](#content)
 
 ## Permission
-> `permission: vip`
->
 > Here you can define a unique permission value for this particle. You don't need to include `particlehats.particle.`, that is automatically added  
+>
+> `permission: vip`  
 > To use this value, just give your players the permission: `particlehats.particle.vip`
+>
+> ###### [Content ▲](#content)
 
 ## Permission Denied
+> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global no permission message, but you can define a unique message that players will see when they try to use this particle  
+>
 > `permission-denied: "&cOnly &eVIP &ccan use this"`
 >
-> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global no permission message, but you can define a unique message that players will see when they try to use this particle
+> ###### [Content ▲](#content)
 
 ## Actions
+> You can define a left & right click action. Actions tell the plugin what to do next.  
 > ```
 > action:
 >   left-click:
@@ -106,7 +120,6 @@
 >     id: mimic
 > ```
 >
-> You can define a left & right click action. Actions tell the plugin what to do next.  
 > Some [[actions|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions]] will need an additional argument to work correctly, like so:
 > ```
 > action:
@@ -114,16 +127,20 @@
 >     id: open_menu
 >     argument: differentMenu.yml
 > ```
+>
+> ###### [Content ▲](#content)
 
 ## Display Mode
+> The [[display mode|https://github.com/MediusEcho/ParticleHatsWiki/wiki/DisplayMode]] Lets you define how items are displayed in menus. If you have more than one item to display, the `icon-update-frequency` will determine how frequently items will be swapped  
 > ```
 > display-mode: display_in_order
 > icon-update-frequency: 2
 > ```
 >
-> The [[display mode|https://github.com/MediusEcho/ParticleHatsWiki/wiki/DisplayMode]] Lets you define how items are displayed in menus. If you have more than one item to display, the `icon-update-frequency` will determine how frequently items will be swapped
+> ###### [Content ▲](#content)
 
 ## Sound
+> Define a custom sound this particle will make when a player clicks on it  
 > ```
 > sound:
 >   id: UI_BUTTON_CLICK
@@ -131,18 +148,21 @@
 >   pitch: 1.0
 > ```
 >
-> Define a custom sound this particle will make when a player clicks on it
+> ###### [Content ▲](#content)
 
 ## Potions
+> A potion effect will be given to this player when they have the particle equipped  
 > ```
 > potion:
 >   id: SPEED
 >   strength: 1
 > ```
 >
-> A potion effect will be given to this player when they have the particle equipped
+> ###### [Content ▲](#content)
 
 ## Type
+> The [[particle type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] that will be used when displaying particles  
+>
 > Normal Type  
 > `type: halo`
 >
@@ -153,9 +173,11 @@
 >   name: butterfly_wings_colorable
 > ```
 >
-> The [[particle type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] that will be used when displaying particles
+> ###### [Content ▲](#content)
 
 ## Location
+> A starting position for your particle, you can fine-tune it by adjusting it's [offset](#offset)  
+>
 > `location: head`
 >
 > Supported values are  
@@ -163,44 +185,59 @@
 > * chest
 > * feet
 >
-> A starting position for your particle, you can fine-tune it by adjusting it's [offset](#offset)
+> ###### [Content ▲](#content)
 
 ## Mode
+> [[Modes|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes]] determine when particles are displayed
+>
 > `mode: active`
 >
-> [[Modes|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Modes]] determine when particles are displayed
+> ###### [Content ▲](#content)
 
 ## Animated
+> Some [[types|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] can be toggled between static & animated
+>
 > `animated: true`
 >
-> Some [[types|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types]] can be toggled between static & animated
+> ###### [Content ▲](#content)
 
 ## Duration
+> If you have given this particle the [[Demo|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#demo]] action then you can define how long this hat will stay equipped
+>
 > `duration: 200`
 >
-> If you have given this particle the [[Demo|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#demo]] action then you can define how long this hat will stay equipped
+> ###### [Content ▲](#content)
 
 ## Price
+> If you have an economy enabled in [[config.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/config.yml]], you can define the price of particles
+>
 > `price: 10`
 >
-> If you have an economy enabled in [[config.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/config.yml]], you can define the price of particles
+> ###### [Content ▲](#content)
 
 ## Speed
+> Defines how fast particles are moving
+>
 > `speed: 0`
 >
-> Defines how fast particles are moving
+> ###### [Content ▲](#content)
 
 ## Count
+> Define how many particles are displayed in each pass.
+>
 > `count: 1`
 >
-> Define how many particles are displayed in each pass.
+> ###### [Content ▲](#content)
 
 ## Scale
+> Want to make a [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] smaller? change it's scale
+>
 > `scale: 1.0`
 >
-> Want to make a [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] smaller? change it's scale
+> ###### [Content ▲](#content)
 
 ## Offset
+> Granular control of where your particle is displayed, offset is relative to your [Location](#location)  
 > ```
 > offset:
 >   x: 0
@@ -208,9 +245,10 @@
 >   z: 0
 > ```
 >
-> Granular control of where your particle is displayed, offset is relative to your [Location](#location)
+> ###### [Content ▲](#content)
 
 ## Random Offset
+> After using `offset`, a random offset will be applied to the particle  
 > ```
 > random-offset
 >   x: 0
@@ -218,9 +256,10 @@
 >   z: 0
 > ```
 >
-> After using `offset`, a random offset will be applied to the particle
+> ###### [Content ▲](#content)
 
 ## Angle
+> Tweak the angle your particle's [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]]  
 > ```
 > angle:
 >   x: 0
@@ -228,26 +267,30 @@
 >   z: 0
 > ```
 >
-> Tweak the angle your particle's [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]]
+> ###### [Content ▲](#content)
 
 ## Update Frequency
+> Define how often this particle is displayed. Particles are checked 20 times a second (every server tick), an `update-frequency` of 2 means this particle will be checked every other tick
+>
 > `update-frequency: 2`
 >
-> Define how often this particle is displayed. Particles are checked 20 times a second (every server tick), an `update-frequency` of 2 means this particle will be checked every other tick
+> ###### [Content ▲](#content)
 
 ## Tracking Method
+> Some types, such as the [[Cape|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types#cape]], are designed to display relative to the players direction. others support multiple [[tracking methods|https://github.com/MediusEcho/ParticleHatsWiki/wiki/TrackingMethods]]
+>
 > `tracking: track_nothing`
 >
-> Some types, such as the [[Cape|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Types#cape]], are designed to display relative to the players direction. others support multiple [[tracking methods|https://github.com/MediusEcho/ParticleHatsWiki/wiki/TrackingMethods]]
+> ###### [Content ▲](#content)
 
 ## Particles
+> Here you can define what particle to display, depending on the [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] picked, you can have multiple particles defined here  
 > ```
 > particles:
 >   '1':
 >     particle: SWEEP_ATTACK
 > ```
 >
-> Here you can define what particle to display, depending on the [[type|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Type]] picked, you can have multiple particles defined here  
 > Some particles will need additional information to work correctly  
 > Color Data
 > ```
@@ -294,8 +337,11 @@
 >       y: 0
 >       z: 0
 > ```
+>
+> ###### [Content ▲](#content)
 
 ## Nodes
+> Nodes are secondary particles displayed along side the main particle. You can create up to 28 additional nodes. Each node is essentially it's own particle, they support all the properties listed above
 > ```
 > nodes:
 >   '1':
@@ -303,5 +349,5 @@
 >   '2':
 >     # All properties above
 > ```
-> 
-> Nodes are secondary particles displayed along side the main particle. You can create up to 28 additional nodes. Each node is essentially it's own particle, they support all the properties listed above
+>
+> ###### [Content ▲](#content)
