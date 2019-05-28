@@ -13,7 +13,7 @@
 - [ ] support for updating tables after release
 
 #### Messages
-- [X] move all editor text & descriptions into messages.yml
+- [X] move all editor text & descriptions into en_US.lang
 
 #### Misc
 - [X] allow players to equip multiple hats at the same time
