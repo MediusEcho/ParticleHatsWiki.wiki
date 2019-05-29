@@ -69,7 +69,7 @@
 > ###### [Content ▲](#content)
 
 ## Custom Equip Message
-> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global equip message that players will see, but you can define your own for each particle.  
+> [[en_US.lang|https://github.com/MediusEcho/ParticleHatsWiki/wiki/en_US.lang]] contains a global equip message that players will see, but you can define your own for each particle.  
 > Anytime the player uses this particle they'll see a custom equip message  
 >
 > `equip-message: "oooh, shiny"`
@@ -104,7 +104,7 @@
 > ###### [Content ▲](#content)
 
 ## Permission Denied
-> [[default_messages.yml|https://github.com/MediusEcho/ParticleHatsWiki/wiki/default_messages.yml]] contains a global no permission message, but you can define a unique message that players will see when they try to use this particle  
+> [[en_US.lang|https://github.com/MediusEcho/ParticleHatsWiki/wiki/en_US.lang]] contains a global no permission message, but you can define a unique message that players will see when they try to use this particle  
 >
 > `permission-denied: "&cOnly &eVIP &ccan use this"`
 >
