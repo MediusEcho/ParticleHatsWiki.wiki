@@ -331,6 +331,7 @@
 >     - GOLD_INGOT
 >     # How long items stay spawned in the world in ticks (20 = 1 second)
 >     item-duration: 20
+>     # Item gravity is only supported on 1.10+
 >     item-gravity: true
 >     item-velocity:
 >       x: 0
