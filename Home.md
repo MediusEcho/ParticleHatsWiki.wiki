@@ -22,14 +22,7 @@
 - [X] make purchase menu customization easier
 - [X] add support for menu aliases (command shortcuts)
 - [ ] Squash all bugs
-- [ ] Create a separate 'particles.yml' menu for each major server version
-  - [ ] 1.14
-  - [X] 1.13
-  - [X] 1.12
-  - [X] 1.11
-  - [X] 1.10
-  - [X] 1.9
-  - [X] 1.8
+- [X] Create a separate 'particles.yml' menu for each major server version
 
 #### Compatibility
 - [X] 1.14
