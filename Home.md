@@ -27,7 +27,7 @@
 #### Compatibility
 - [X] 1.14
 - [X] 1.13
-- [X] 1.12 (1.12 - 1.14+: MySQL version 8.0+)
+- [X] 1.12 (1.12 - 1.14+: MySQL version 5.7.26+)
 - [X] 1.11 (1.8 - 1.11: MySQL working with version 5.7.26)
 - [X] 1.10
 - [X] 1.9
