@@ -48,3 +48,10 @@
 > wildcard: `particlehats.command.*` or `particlehats.command.edit.*`
 >
 > Opens the MenuEditor with this menu loaded
+
+## Open Menu
+> `/h open [menu]`  
+> permission: `particlehats.command.open.[menu]`  
+> wildcard: `particlehats.command.*` or `particlehats.command.open.*`
+>
+> Opens this menu as if the player used `/h` normally
