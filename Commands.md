@@ -54,4 +54,4 @@
 > permission: `particlehats.command.open.[menu]`  
 > wildcard: `particlehats.command.*` or `particlehats.command.open.*`
 >
-> Opens this menu as if the player used `/h` normally
+> Open this menu as if the player used `/h` normally
