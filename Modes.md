@@ -18,7 +18,7 @@ Modes tell the plugin when particles should be displayed to players
 > You can configure which entities are checked in [[config.yml|]]  
 > mode: `when_peaceful`
 
-## Gliding
+## Gliding (1.9+)
 > Display particles when the player is using an Elytra  
 > mode: `when_gliding`
 
@@ -26,7 +26,7 @@ Modes tell the plugin when particles should be displayed to players
 > Only display particles when the player is running  
 > mode: `when_sprinting`
 
-## Swimming
+## Swimming (1.13+)
 > Only display particles when the player is swimming  
 > mode: `when_swimming`
 
