@@ -117,4 +117,4 @@
 > wildcard: `particlehats.command.*`
 >
 > Lets players use @p & @r target selectors when using commands  
-> > _at the moment, only `/h clear` & `/h set` use target selectors_
+> > _at the moment, only `/h clear`, `/h set` & `/h open` use target selectors_
