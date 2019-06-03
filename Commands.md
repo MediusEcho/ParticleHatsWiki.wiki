@@ -106,7 +106,7 @@
 > Lets the player manage their equipped particles
 
 ## Import
-> /h import [menu]`  
+> `/h import [menu]`  
 > permission: `particlehats.command.import`  
 > wildcard: `particlehats.command.*`
 >
