@@ -55,7 +55,7 @@ Actions tell the plugin what to do when a player clicks an item in your menus
 > ```
 > left/right-click:
 >   id: open_menu
->   argument: menuName.yml
+>   argument: menuName
 > ```
 
 ## Open Menu (with permission)
