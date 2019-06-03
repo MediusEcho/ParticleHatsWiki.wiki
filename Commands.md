@@ -60,6 +60,12 @@
 >
 > Open this menu as if the player used `/h` normally
 
+> `/h open [menu] [player]`  
+> permissison: `particlehats.command.open.player`  
+> wildcard: `particlehats.command.*` or `particlehats.command.open.*`
+>
+> Opens this menu for the target player as if they used the command `/h` normally
+
 ## Groups
 > `/h group add [name] [menu] [weight]`  
 > permission: `particlehats.command.group.add`  
