@@ -10,7 +10,6 @@
 - [X] command to add existing .yml menus into a database
 - [X] ability to edit groups
 - [X] ability to add / remove custom types
-- [ ] support for updating tables after release
 
 #### Messages
 - [X] move all editor text & descriptions into en_US.lang
