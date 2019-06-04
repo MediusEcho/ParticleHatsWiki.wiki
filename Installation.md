@@ -15,8 +15,12 @@ __MySQL Database__
 6. Start your server. Your database type will default to yaml if there are any issues connecting to the MySQL database
 
 ## Updating from an older version
-1. Stop your server
-2. If you are updating from `3.7.5` or lower then it is recommended that you rename your existing `config.yml` file to something like `config_backup.yml`. version 4.0+ use a different `config.yml` layout that is not compatible with older config files. Once the new `config.yml` has been created, you can transfer your previous `config.yml` values into the new file
+1. Stop your server.
+2. Navigate to `plugins/ParticleHats/` and rename `config.yml` to something like `config_backup.yml`.
+3. Start your server. A new `config.yml` will be created with a new layout that is not compatible with your current config file.
+3. Transfer your existing config values over to the new `config.yml`.
+4. If you want to continue using the yaml database, you can use `/h reload` to load your updated config values.
+5. If you want to switch to MySQL follow the steps above under __MySQL Database__
 
 ## Requirements
 - Java 8
