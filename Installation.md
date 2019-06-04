@@ -27,6 +27,8 @@ __MySQL Database__
 - Java 8
 
 ## Compatibility
+
+__Versions__
 - 1.8.x
 - 1.9.x
 - 1.10.x
@@ -37,3 +39,7 @@ __MySQL Database__
   
 __Not Working__
 * 1.7.10: While there are no errors when using this plugin on 1.7.10. Particles do not render.
+
+__MySQL__
+* `1.8` through `1.11` is compatible with MySQL community server 5.7.6, version 8.0 does not work
+* `1.12` through `1.14+` is compatible with MySQL community server 5.7.6+
