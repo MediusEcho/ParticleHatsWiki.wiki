@@ -15,12 +15,13 @@ __MySQL Database__
 6. Start your server. Your database type will default to yaml if there are any issues connecting to the MySQL database
 
 ## Updating from an older version
-1. Stop your server.
-2. Navigate to `plugins/ParticleHats/` and rename `config.yml` to something like `config_backup.yml`.
-3. Start your server. A new `config.yml` will be created with a new layout that is not compatible with your current config file.
-3. Transfer your existing config values over to the new `config.yml`.
-4. If you want to continue using the yaml database, you can use `/h reload` to load your updated config values.
-5. If you want to switch to MySQL follow the steps above under __MySQL Database__
+1. Download the latest version [[here|https://www.spigotmc.org/resources/particlehats.1007/]]
+2. Stop your server.
+3. Navigate to `plugins/ParticleHats/` and rename `config.yml` to something like `config_backup.yml`.
+4. Start your server. A new `config.yml` will be created with a new layout that is not compatible with your current config file.
+5. Transfer your existing config values over to the new `config.yml`.
+6. If you want to continue using the yaml database, you can use `/h reload` to load your updated config values.
+7. If you want to switch to MySQL follow the steps above under __MySQL Database__
 
 ## Requirements
 - Java 8
