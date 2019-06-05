@@ -24,7 +24,7 @@
 - [X] support for animated menus
 - [X] make purchase menu customization easier
 - [X] add support for menu aliases (command shortcuts)
-- [X] Squash all bugs
+- [ ] Squash all bugs
 - [X] Create a separate 'particles.yml' menu for each major server version
 
 #### Compatibility
