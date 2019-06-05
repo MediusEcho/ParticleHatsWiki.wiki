@@ -1,5 +1,5 @@
 ## First time installing
-1. Download the latest version [[here|https://www.spigotmc.org/resources/particlehats.1007/]].
+1. Download the latest version [[here|https://github.com/MediusEcho/ParticleHatsWiki/releases]].
 2. Place `ParticleHats.jar` into your `plugins` directory.
 3. Stop & start your server. The default configuration files will be created.
 
@@ -11,11 +11,12 @@ __MySQL Database__
 2. Navigate to `plugins/ParticleHats/config.yml`
 3. Configure your database properties.
 4. Create the database `ParticleHats`, or use your own database name. Just make sure the `database` property in `config.yml` matches the database you create.
-5. You can configure additional properties that will be included when connecting to the database, by default `?useSSL=false` is included.
-6. Start your server. Your database type will default to yaml if there are any issues connecting to the MySQL database.
+5. Create a unique user with privilege to modify your ParticleHats database.
+6. You can configure additional properties that will be included when connecting to the database, by default `?useSSL=false` is included.
+7. Start your server. Your database type will default to yaml if there are any issues connecting to the MySQL database.
 
 ## Updating from an older version
-1. Download the latest version [[here|https://www.spigotmc.org/resources/particlehats.1007/]].
+1. Download the latest version [[here|https://github.com/MediusEcho/ParticleHatsWiki/releases]].
 2. Stop your server.
 3. Navigate to `plugins/ParticleHats/` and rename `config.yml` to something like `config_backup.yml`
 4. Start your server. A new `config.yml` will be created with a new layout that is not compatible with your current config file.
