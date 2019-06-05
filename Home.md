@@ -1,4 +1,4 @@
-![ParticleHats Banner](http://i.imgur.com/4kxcOsc.png?1)
+![ParticleHats Banner](https://i.imgur.com/0DVAyL4.png)
 
 ## 4.0 Roadmap
 
