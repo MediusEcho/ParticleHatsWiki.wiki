@@ -4,6 +4,7 @@
 
 #### Release
 - [ ] Release ParticleHats-RC1 for testing
+- [ ] Finish 4.0 Wiki
 
 #### MySQL:
 - [X] re-write menu editor to support mysql & yml
