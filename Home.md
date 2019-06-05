@@ -2,6 +2,9 @@
 
 ## 4.0 Roadmap
 
+#### Release
+- [ ] Release ParticleHats-RC1 for testing
+
 #### MySQL:
 - [X] re-write menu editor to support mysql & yml
 - [X] load / save menus
@@ -20,7 +23,7 @@
 - [X] support for animated menus
 - [X] make purchase menu customization easier
 - [X] add support for menu aliases (command shortcuts)
-- [ ] Squash all bugs
+- [X] Squash all bugs
 - [X] Create a separate 'particles.yml' menu for each major server version
 
 #### Compatibility
