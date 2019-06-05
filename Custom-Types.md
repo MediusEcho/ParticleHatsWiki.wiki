@@ -1,5 +1,6 @@
 Custom Types are images that you create yourself.  
-Throw them in `ParticleHats/types` and run `/h reload` to load them on your server
+Throw them in `ParticleHats/types` and run `/h reload` to load them on your server.  
+If you're using a MySQL database they you'll need to run `/h type add <type>` to add them to your database
 
 ## Example Image
 ![Vampire Wings](https://i.imgur.com/BQKxajW.png)
