@@ -3,7 +3,7 @@
 ## 4.0 Roadmap
 
 #### Release
-- [X] Release ParticleHats-RC1 for testing. Download [here](https://github.com/MediusEcho/ParticleHatsWiki/releases/tag/4.0.0-RC1)
+- [X] Release ParticleHats-RC for testing. Download [here](https://github.com/MediusEcho/ParticleHatsWiki/releases/tag/4.0.0-RC2)
 - [ ] Finish 4.0 Wiki
 - [ ] Update Spigot resource page
 
