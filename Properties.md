@@ -128,6 +128,22 @@
 >     argument: differentMenu.yml
 > ```
 >
+> Supported values are  
+> * [[equip|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#equip]]
+> * [[toggle|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#toggle]]
+> * [[close|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#close]]
+> * [[dummy|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#dummy]]
+> * [[override|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#override]]
+> * [[clear|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#clear]]
+> * [[command|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#command]]
+> * [[open_menu|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#open-menu]]
+> * [[open_menu_permission|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#open-menu-with-permission]]
+> * [[purchase_confirm|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#confirm-purchase]]
+> * [[purchase_deny|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#cancel-purchase]]
+> * [[purchase_item|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#purchase-item]]
+> * [[mimic|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#mimic]]
+> * [[demo|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#demo]]
+> * [[active_particles|https://github.com/MediusEcho/ParticleHatsWiki/wiki/Actions#active-particles]]
 > ###### [Content ▲](#content)
 
 ## Display Mode
@@ -137,6 +153,9 @@
 > icon-update-frequency: 2
 > ```
 >
+> Supported values are  
+> * display_in_order  
+> * display_randomly
 > ###### [Content ▲](#content)
 
 ## Sound
