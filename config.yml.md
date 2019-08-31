@@ -1,13 +1,26 @@
 ```
+###########################################################
+#                                                         #
+#                      ParticleHats                       #
+#                     by Medius_Echo                      #
+#                                                         #
+# Source Code: https://github.com/MediusEcho/ParticleHats #
+# Wiki: https://github.com/MediusEcho/ParticleHats/Wiki   #
+#                                                         #
+###########################################################
 #
 # Don't Change This!
 # This value gets updated automatically
-version: 1.0
+version: 1.1
+#
+# Enable automatic config updates
+config-auto-update: true
 #
 # Set the default menu that will open any time a player executes /h
 default-menu: particles.yml
 #
-# Language file
+# Set the language file
+# You must create your own .lang file if you want to edit messages
 lang: en_US.lang
 #
 # Loads the included menus:
@@ -40,6 +53,9 @@ live-menu-update-frequency: 5
 # Set the maximum amount of hats a player can be wearing at once. Range is (1 - 28)
 max-hats: 7
 #
+# unequips a players oldest hat if they equip more than allowed
+unequip-overflow-hats: false
+#
 # Checks the players purchased history from older versions
 # 
 # Older purchase history is not as accurate, players may be able to equip newer particles they
@@ -62,7 +78,7 @@ database:
   hostname: host
   port: 3306
   database: ParticleHats
-
+  
   # Advanced properties used when connecting to the database
   configuration-properties: "?useSSL=false"
 #
@@ -86,11 +102,11 @@ flags:
 #
 afk:
   # Set how many seconds the plugin will wait before marking a player as AFK
-  cooldown: 1
+  cooldown: 7
 #
 combat:
   # Set how many seconds the plugin will wait before marking a player as peaceful
-  cooldown: 1
+  cooldown: 5
   #
   # These combat flags allow you to specify which types of entities to check for when a player is attacking
   #
@@ -112,6 +128,7 @@ menu:
   lock-hats-without-permission: false
   #
   # Shows the hats description when it is locked
+  # This only affects the "description" property, an items "permission-description" will still appear
   show-description-when-locked: false
   #
   locked-item:
@@ -162,6 +179,11 @@ editor:
   #
   # Set how long to wait before canceling a meta edit
   meta-time-limit: 30
+  #
+  # Restrict players from using commands while editing.
+  # When a player is editing meta properties, they'll be asked to type in chat, or by using /h meta. This will prevent them from
+  # using other plugin commands until they're done.
+  restrict-commands-while-editing: true
   #
   sound:
     #
